@@ -3,79 +3,537 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Yashasvi Tomar | AI/ML & Data Science Engineer</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&family=Raleway:wght@700&display=swap"
+    <title>
+        Yashasvi Tomar | AI/ML & Data Science Engineer
+    </title>
+
+    <!-- GOOGLE FONTS -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Orbitron:wght@500;600;700&family=Poppins:wght@300;400;500;600&family=Raleway:wght@600;700&display=swap"
         rel="stylesheet">
 
-    <!-- FontAwesome -->
-    <link rel="stylesheet"
+    <!-- FONT AWESOME -->
+    <link
+        rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <!-- Main CSS -->
+    <!-- MAIN CSS -->
     <link rel="stylesheet" href="style.css">
+
+
+    <!-- =====================================================
+                     EXTRA HERO / BLOG CSS
+    ====================================================== -->
+
+    <style>
+
+        /* =====================================================
+                         HERO METRICS
+        ====================================================== */
+
+        .hero-metrics {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            margin-top: 10px;
+        }
+
+
+        /* =====================================================
+                         PHOTO + ORBIT
+        ====================================================== */
+
+        .hero-orbit-wrapper {
+            width: 240px;
+            height: 240px;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+
+        .hero-orbit {
+            width: 240px;
+            height: 240px;
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+
+            border: 1px solid rgba(255,77,109,.35);
+
+            animation:
+                spin 16s linear infinite;
+        }
+
+
+        .hero-orbit i {
+            position: absolute;
+
+            background: #14060c;
+            color: #ff4d6d;
+
+            padding: 8px;
+            border-radius: 50%;
+
+            font-size: 13px;
+
+            box-shadow:
+                0 0 14px rgba(255,77,109,.55);
+
+            z-index: 3;
+        }
+
+
+        /* IMAGE 1 — ORBIT IMAGE */
+
+        .hero-orbit-image {
+            position: absolute;
+
+            width: 38px;
+            height: 38px;
+
+            object-fit: contain;
+
+            top: -18px;
+            left: 50%;
+
+            transform: translateX(-50%);
+
+            z-index: 4;
+
+            filter:
+                drop-shadow(0 0 10px rgba(255,77,109,.7));
+        }
+
+
+        .hero-i1 {
+            top: -8px;
+            left: 50%;
+
+            transform:
+                translateX(-50%);
+        }
+
+
+        .hero-i2 {
+            right: -8px;
+            top: 50%;
+
+            transform:
+                translateY(-50%);
+        }
+
+
+        .hero-i3 {
+            bottom: -8px;
+            left: 50%;
+
+            transform:
+                translateX(-50%);
+        }
+
+
+        .hero-i4 {
+            left: -8px;
+            top: 50%;
+
+            transform:
+                translateY(-50%);
+        }
+
+
+        /* =====================================================
+                         IMAGE 2 — CENTER PHOTO
+        ====================================================== */
+
+        .hero-photo {
+            position: absolute;
+
+            width: 140px;
+            height: 140px;
+
+            top: 50%;
+            left: 50%;
+
+            transform:
+                translate(-50%, -50%);
+
+            border-radius: 50%;
+
+            overflow: hidden;
+
+            border:
+                3px solid #ff4d6d;
+
+            box-shadow:
+                0 0 20px rgba(255,77,109,.7),
+                0 0 45px rgba(255,0,80,.35);
+
+            z-index: 5;
+
+            background: #14060c;
+        }
+
+
+        .hero-photo img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            display: block;
+        }
+
+
+        /* =====================================================
+                         HORIZONTAL STAT ROW
+        ====================================================== */
+
+        .hero-stat-row {
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            gap: 0;
+        }
+
+
+        .hero-stat {
+            min-width: 105px;
+
+            padding:
+                0 22px;
+
+            text-align: center;
+
+            border-right:
+                1px solid
+                rgba(255,77,109,.35);
+        }
+
+
+        .hero-stat:last-child {
+            border-right: none;
+        }
+
+
+        .hero-stat h4 {
+            font-family:
+                "Orbitron",
+                sans-serif;
+
+            font-size: 25px;
+
+            color: #ffffff;
+
+            margin-bottom: 5px;
+        }
+
+
+        .hero-stat p {
+            font-size: 11px;
+
+            color: #bdbdbd;
+
+            margin: 0;
+        }
+
+
+        /* =====================================================
+                         METRICS QUOTE
+        ====================================================== */
+
+        .metrics-quote {
+            margin-top: 25px;
+
+            text-align: center;
+
+            font-size: 12px;
+
+            color: #bdbdbd;
+
+            font-style: italic;
+        }
+
+
+        /* =====================================================
+                         PROJECT SMALL ICON
+        ====================================================== */
+
+        .project-mini-icon {
+            width: 38px;
+            height: 38px;
+
+            border-radius: 12px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            margin-bottom: 14px;
+
+            color: #ff4d6d;
+
+            background:
+                rgba(255,77,109,.10);
+
+            border:
+                1px solid
+                rgba(255,77,109,.30);
+
+            box-shadow:
+                0 0 15px
+                rgba(255,77,109,.15);
+
+            font-size: 17px;
+        }
+
+
+        /* =====================================================
+                         BLOG CARDS
+        ====================================================== */
+
+        .blog-card-link {
+            text-decoration: none;
+
+            color: inherit;
+
+            display: block;
+        }
+
+
+        .blog-card {
+            cursor: pointer;
+
+            transition:
+                .35s ease;
+        }
+
+
+        .blog-card:hover {
+            transform:
+                translateY(-8px);
+        }
+
+
+        .blog-mini-icon {
+            width: 50px;
+            height: 50px;
+
+            border-radius: 15px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            margin-bottom: 18px;
+
+            color: #ff4d6d;
+
+            background:
+                rgba(255,77,109,.10);
+
+            border:
+                1px solid
+                rgba(255,77,109,.30);
+
+            font-size: 21px;
+        }
+
+
+        .blog-category {
+            display: inline-block;
+
+            font-size: 10px;
+
+            letter-spacing: 2px;
+
+            color: #ff4d6d;
+
+            margin-bottom: 10px;
+        }
+
+
+        .read-more {
+            margin-top: 18px;
+
+            color: #ff4d6d;
+
+            font-size: 13px;
+
+            font-weight: 600;
+
+            display: inline-flex;
+
+            gap: 8px;
+
+            align-items: center;
+
+            transition: .3s;
+        }
+
+
+        .blog-card:hover .read-more {
+            gap: 14px;
+        }
+
+
+        /* =====================================================
+                         RESPONSIVE HERO
+        ====================================================== */
+
+        @media (max-width: 900px) {
+
+            .hero-metrics {
+                flex-direction: column;
+                gap: 25px;
+            }
+
+
+            .hero-stat-row {
+                width: 100%;
+            }
+        }
+
+
+        @media (max-width: 500px) {
+
+            .hero-orbit-wrapper {
+                width: 200px;
+                height: 200px;
+            }
+
+
+            .hero-orbit {
+                width: 200px;
+                height: 200px;
+            }
+
+
+            .hero-photo {
+                width: 120px;
+                height: 120px;
+            }
+
+
+            .hero-stat {
+                min-width: auto;
+
+                padding:
+                    0 12px;
+            }
+
+
+            .hero-stat h4 {
+                font-size: 19px;
+            }
+        }
+
+    </style>
+
 </head>
+
 
 <body>
 
+
     <!-- =====================================================
-                         NAVIGATION
+                           NAVIGATION
     ====================================================== -->
 
     <header>
+
         <div class="header-list">
+
             <div class="div-list">
 
                 <ul class="ul-list">
 
                     <li class="active">
                         <i class="fa-solid fa-house"></i>
-                        <a href="#intro">Home</a>
+
+                        <a href="#intro">
+                            Home
+                        </a>
                     </li>
+
 
                     <li>
                         <i class="fa-solid fa-user"></i>
-                        <a href="#about">About</a>
+
+                        <a href="#about">
+                            About
+                        </a>
                     </li>
+
 
                     <li>
                         <i class="fa-solid fa-code"></i>
-                        <a href="#skills">Tech Stack</a>
+
+                        <a href="#skills">
+                            Tech Stack
+                        </a>
                     </li>
+
 
                     <li>
                         <i class="fa-solid fa-chart-line"></i>
-                        <a href="#data-analytics">Analytics</a>
+
+                        <a href="#data-analytics">
+                            Analytics
+                        </a>
                     </li>
+
 
                     <li>
                         <i class="fa-solid fa-briefcase"></i>
-                        <a href="#experience">Experience</a>
+
+                        <a href="#experience">
+                            Experience
+                        </a>
                     </li>
+
 
                     <li>
                         <i class="fa-solid fa-folder-open"></i>
-                        <a href="#projects">Projects</a>
+
+                        <a href="#projects">
+                            Projects
+                        </a>
                     </li>
+
 
                     <li>
                         <i class="fa-solid fa-newspaper"></i>
-                        <a href="#blog">Blog</a>
+
+                        <a href="#blog">
+                            Blog
+                        </a>
                     </li>
+
 
                     <li>
                         <i class="fa-solid fa-envelope"></i>
-                        <a href="#contact">Contact</a>
+
+                        <a href="#contact">
+                            Contact
+                        </a>
                     </li>
 
                 </ul>
 
             </div>
+
         </div>
+
     </header>
+
 
 
     <!-- =====================================================
@@ -88,20 +546,33 @@
 
             <div class="card fade-in">
 
+
+                <!-- TAGS -->
+
                 <div class="top-tags">
 
-                    <span>AI / ML DEVELOPER</span>
+                    <span>
+                        AI / ML DEVELOPER
+                    </span>
 
-                    <span>DATA ANALYST</span>
+                    <span>
+                        DATA ANALYST
+                    </span>
 
-                    <span>ELECTRONICS ENGINEER</span>
+                    <span>
+                        ELECTRONICS ENGINEER
+                    </span>
 
                 </div>
 
 
+
                 <div class="content">
 
-                    <!-- LEFT -->
+
+                    <!-- =================================================
+                               LEFT HERO
+                    ================================================== -->
 
                     <div class="left">
 
@@ -112,11 +583,11 @@
 
                         <p class="desc">
 
-                            Electronics Engineering student at Madhav Institute
-                            of Technology & Science (2024–2028), passionate about
-                            Machine Learning, Deep Learning, Generative AI,
-                            RAG, Computer Vision, Data Science, and modern
-                            web development.
+                            Electronics Engineering student at Madhav
+                            Institute of Technology & Science (2024–2028),
+                            passionate about Machine Learning, Deep Learning,
+                            Generative AI, RAG, Computer Vision, Data Science,
+                            and modern web development.
 
                         </p>
 
@@ -124,8 +595,11 @@
                         <div class="live-line">
 
                             <span>
+
                                 <i class="fa-solid fa-circle-dot"></i>
+
                                 OPEN FOR INTERNSHIPS & PLACEMENTS
+
                             </span>
 
                         </div>
@@ -133,7 +607,10 @@
 
                         <div class="buttons">
 
-                            <a href="#projects" class="btn">
+                            <a
+                                href="#projects"
+                                class="btn"
+                            >
 
                                 <i class="fa-solid fa-rocket"></i>
 
@@ -142,7 +619,10 @@
                             </a>
 
 
-                            <a href="#contact" class="btn">
+                            <a
+                                href="#contact"
+                                class="btn"
+                            >
 
                                 <i class="fa-solid fa-paper-plane"></i>
 
@@ -155,13 +635,18 @@
                     </div>
 
 
-                    <!-- RIGHT -->
+
+                    <!-- =================================================
+                               RIGHT METRICS
+                    ================================================== -->
 
                     <div class="right">
 
                         <div class="right-head">
 
-                            <span>METRICS</span>
+                            <span>
+                                METRICS
+                            </span>
 
                             <span class="online">
                                 ● ACTIVE
@@ -170,65 +655,129 @@
                         </div>
 
 
-                        <div class="orbit-box">
-
-    <div class="orbit">
-
-        <i class="fa-solid fa-brain i1"></i>
-        <i class="fa-solid fa-database i2"></i>
-        <i class="fa-solid fa-eye i3"></i>
-        <i class="fa-solid fa-code i4"></i>
-
-    </div>
-
-    <!-- YOUR PHOTO IN CENTER -->
-    <div class="core">
-        <img src="gittt.jpeg" alt="Yashasvi Tomar">
-    </div>
-
-</div>
+                        <div class="hero-metrics">
 
 
-                            <div class="core">
+                            <!-- ORBIT + PHOTO -->
 
-                                <span>AI / ML</span>
+                            <div class="hero-orbit-wrapper">
+
+
+                                <div class="hero-orbit">
+
+
+                                    <!-- IMAGE 1 -->
+
+                                    <img
+                                        src="image1.png"
+                                        class="hero-orbit-image"
+                                        alt=""
+                                    >
+
+
+                                    <i
+                                        class="fa-solid fa-brain hero-i1"
+                                    ></i>
+
+
+                                    <i
+                                        class="fa-solid fa-database hero-i2"
+                                    ></i>
+
+
+                                    <i
+                                        class="fa-solid fa-eye hero-i3"
+                                    ></i>
+
+
+                                    <i
+                                        class="fa-solid fa-code hero-i4"
+                                    ></i>
+
+
+                                </div>
+
+
+                                <!-- IMAGE 2 -->
+
+                                <div class="hero-photo">
+
+                                    <img
+                                        src="image2.png"
+                                        alt="Yashasvi Tomar"
+                                    >
+
+                                </div>
+
 
                             </div>
 
-                        </div>
 
 
-                        <div class="stats">
+                            <!-- =================================================
+                                  HORIZONTAL STATS
+                            ================================================== -->
 
                             <div>
 
-                                <h4>7.82</h4>
+                                <div class="hero-stat-row">
 
-                                <p>CGPA</p>
+
+                                    <div class="hero-stat">
+
+                                        <h4>
+                                            7.82
+                                        </h4>
+
+                                        <p>
+                                            CGPA
+                                        </p>
+
+                                    </div>
+
+
+                                    <div class="hero-stat">
+
+                                        <h4>
+                                            100+
+                                        </h4>
+
+                                        <p>
+                                            LeetCode
+                                        </p>
+
+                                    </div>
+
+
+                                    <div class="hero-stat">
+
+                                        <h4>
+                                            3rd
+                                        </h4>
+
+                                        <p>
+                                            Year
+                                        </p>
+
+                                    </div>
+
+
+                                </div>
+
+
+                                <p class="metrics-quote">
+
+                                    "Turning ideas into real-world impact."
+
+                                </p>
 
                             </div>
 
-
-                            <div>
-
-                                <h4>100+</h4>
-
-                                <p>LeetCode Solved</p>
-
-                            </div>
-
-
-                            <div>
-
-                                <h4>3rd</h4>
-
-                                <p>Year B.Tech</p>
-
-                            </div>
 
                         </div>
 
                     </div>
+
 
                 </div>
 
@@ -239,31 +788,45 @@
     </section>
 
 
+
     <!-- =====================================================
                            ABOUT SECTION
     ====================================================== -->
 
-    <section class="about" id="about">
+    <section
+        class="about"
+        id="about"
+    >
+
 
         <div class="about-info">
 
+
             <div class="info-text">
 
-                <h5>BIOGRAPHY</h5>
+                <h5>
+                    BIOGRAPHY
+                </h5>
+
 
                 <p>
-                    Passionate about solving real-world problems through
-                    data, intelligent systems, and modern technology.
+
+                    Passionate about solving real-world problems
+                    through data, intelligent systems, and modern technology.
+
                 </p>
 
             </div>
 
+
         </div>
+
 
 
         <div class="about-info2">
 
-            <!-- PHOTO -->
+
+            <!-- IMAGE 3 -->
 
             <div class="photo-container">
 
@@ -271,21 +834,31 @@
 
                 <div class="tape tape2"></div>
 
-                <img src="gittt.jpeg" alt="Yashasvi Tomar">
+
+                <img
+                    src="image3.png"
+                    alt="Yashasvi Tomar"
+                >
 
             </div>
 
 
-            <!-- ABOUT TEXT -->
+
+            <!-- TEXT -->
 
             <div class="about-text">
 
-                <h3>About Me</h3>
+                <h3>
+                    About Me
+                </h3>
+
 
                 <p>
 
                     I am a 3rd-year
-                    <span>Electronics Engineering</span>
+                    <span>
+                        Electronics Engineering
+                    </span>
                     student at
                     <span>
                         Madhav Institute of Technology and Science (MITS)
@@ -310,6 +883,7 @@
 
                 </p>
 
+
             </div>
 
         </div>
@@ -317,13 +891,21 @@
     </section>
 
 
+
     <!-- =====================================================
-                         TECH STACK
+                           TECH STACK
     ====================================================== -->
 
-    <section class="services" id="skills">
+    <section
+        class="services"
+        id="skills"
+    >
 
-        <h1>TECH STACK</h1>
+
+        <h1>
+            TECH STACK
+        </h1>
+
 
         <hr>
 
@@ -339,6 +921,7 @@
             </p>
 
         </div>
+
 
 
         <div class="services-content">
@@ -357,14 +940,15 @@
                     </div>
 
 
-                    <h3>AI & Machine Learning</h3>
+                    <h3>
+                        AI & Machine Learning
+                    </h3>
 
 
                     <p>
 
                         Building predictive models, ML pipelines,
-                        deep learning systems, and intelligent
-                        applications.
+                        deep learning systems, and intelligent applications.
 
                     </p>
 
@@ -383,6 +967,7 @@
                 </div>
 
 
+
                 <!-- GENERATIVE AI -->
 
                 <div class="service-card">
@@ -394,14 +979,15 @@
                     </div>
 
 
-                    <h3>Generative AI</h3>
+                    <h3>
+                        Generative AI
+                    </h3>
 
 
                     <p>
 
                         Developing LLM-powered applications using
-                        RAG pipelines, vector databases,
-                        and AI APIs.
+                        RAG pipelines, vector databases, and AI APIs.
 
                     </p>
 
@@ -419,6 +1005,7 @@
                 </div>
 
 
+
                 <!-- FULL STACK -->
 
                 <div class="service-card">
@@ -430,7 +1017,9 @@
                     </div>
 
 
-                    <h3>Full-Stack Development</h3>
+                    <h3>
+                        Full-Stack Development
+                    </h3>
 
 
                     <p>
@@ -456,7 +1045,8 @@
                 </div>
 
 
-                <!-- DATA / DATABASE -->
+
+                <!-- DATA -->
 
                 <div class="service-card">
 
@@ -467,7 +1057,9 @@
                     </div>
 
 
-                    <h3>Data & Databases</h3>
+                    <h3>
+                        Data & Databases
+                    </h3>
 
 
                     <p>
@@ -493,6 +1085,7 @@
                 </div>
 
 
+
                 <!-- TOOLS -->
 
                 <div class="service-card">
@@ -504,7 +1097,9 @@
                     </div>
 
 
-                    <h3>Tools & Platforms</h3>
+                    <h3>
+                        Tools & Platforms
+                    </h3>
 
 
                     <p>
@@ -530,6 +1125,7 @@
                 </div>
 
 
+
                 <!-- DSA -->
 
                 <div class="service-card">
@@ -541,14 +1137,15 @@
                     </div>
 
 
-                    <h3>Problem Solving</h3>
+                    <h3>
+                        Problem Solving
+                    </h3>
 
 
                     <p>
 
                         Practicing Data Structures and Algorithms
-                        with focus on problem solving and
-                        coding interviews.
+                        with focus on problem solving and coding interviews.
 
                     </p>
 
@@ -565,6 +1162,7 @@
 
                 </div>
 
+
             </div>
 
         </div>
@@ -572,13 +1170,21 @@
     </section>
 
 
+
     <!-- =====================================================
-                       DATA ANALYTICS
+                         DATA ANALYTICS
     ====================================================== -->
 
-    <section class="services" id="data-analytics">
+    <section
+        class="services"
+        id="data-analytics"
+    >
 
-        <h1>DATA ANALYTICS</h1>
+
+        <h1>
+            DATA ANALYTICS
+        </h1>
+
 
         <hr>
 
@@ -594,6 +1200,7 @@
             </p>
 
         </div>
+
 
 
         <div class="services-content">
@@ -612,14 +1219,15 @@
                     </div>
 
 
-                    <h3>SQL & Data Querying</h3>
+                    <h3>
+                        SQL & Data Querying
+                    </h3>
 
 
                     <p>
 
                         Writing analytical SQL queries to extract,
-                        transform, aggregate, and analyze
-                        structured data.
+                        transform, aggregate, and analyze structured data.
 
                     </p>
 
@@ -638,6 +1246,7 @@
                 </div>
 
 
+
                 <!-- PYTHON -->
 
                 <div class="service-card">
@@ -649,14 +1258,15 @@
                     </div>
 
 
-                    <h3>Python Data Analysis</h3>
+                    <h3>
+                        Python Data Analysis
+                    </h3>
 
 
                     <p>
 
                         Using Python to clean, transform,
-                        explore, and analyze datasets to
-                        discover useful patterns.
+                        explore, and analyze datasets.
 
                     </p>
 
@@ -674,6 +1284,7 @@
                 </div>
 
 
+
                 <!-- VISUALIZATION -->
 
                 <div class="service-card">
@@ -685,14 +1296,15 @@
                     </div>
 
 
-                    <h3>Data Visualization</h3>
+                    <h3>
+                        Data Visualization
+                    </h3>
 
 
                     <p>
 
-                        Creating clear visualizations to
-                        communicate trends, relationships,
-                        and patterns.
+                        Creating clear visualizations to communicate
+                        trends, relationships, and patterns.
 
                     </p>
 
@@ -710,6 +1322,7 @@
                 </div>
 
 
+
                 <!-- EDA -->
 
                 <div class="service-card">
@@ -721,14 +1334,15 @@
                     </div>
 
 
-                    <h3>Exploratory Data Analysis</h3>
+                    <h3>
+                        Exploratory Data Analysis
+                    </h3>
 
 
                     <p>
 
-                        Exploring datasets using statistical
-                        analysis, correlation, distributions,
-                        and feature relationships.
+                        Exploring datasets using statistical analysis,
+                        correlation, distributions, and feature relationships.
 
                     </p>
 
@@ -745,6 +1359,7 @@
 
                 </div>
 
+
             </div>
 
         </div>
@@ -752,13 +1367,21 @@
     </section>
 
 
+
     <!-- =====================================================
-                  EXPERIENCE & LEADERSHIP
+                   EXPERIENCE & LEADERSHIP
     ====================================================== -->
 
-    <section class="services" id="experience">
+    <section
+        class="services"
+        id="experience"
+    >
 
-        <h1>EXPERIENCE & LEADERSHIP</h1>
+
+        <h1>
+            EXPERIENCE & LEADERSHIP
+        </h1>
+
 
         <hr>
 
@@ -775,10 +1398,11 @@
         </div>
 
 
+
         <div class="projects-container">
 
 
-            <!-- TNP CELL -->
+            <!-- TNP -->
 
             <div class="project-card">
 
@@ -789,14 +1413,16 @@
                 </div>
 
 
-                <h3>Training & Placement Cell</h3>
+                <h3>
+                    Training & Placement Cell
+                </h3>
 
 
                 <p>
 
-                    Student Coordinator at the Training &
-                    Placement Cell, contributing to placement-related
-                    coordination, communication, and student activities.
+                    Student Coordinator contributing to
+                    placement-related coordination,
+                    communication, and student activities.
 
                 </p>
 
@@ -813,7 +1439,8 @@
             </div>
 
 
-            <!-- STARTUP CELL -->
+
+            <!-- STARTUP -->
 
             <div class="project-card">
 
@@ -824,13 +1451,14 @@
                 </div>
 
 
-                <h3>Startup Cell</h3>
+                <h3>
+                    Startup Cell
+                </h3>
 
 
                 <p>
 
-                    Involved in Startup Cell activities,
-                    supporting entrepreneurship-focused
+                    Involved in entrepreneurship-focused
                     initiatives, events, and student innovation.
 
                 </p>
@@ -847,7 +1475,8 @@
             </div>
 
 
-            <!-- ROCKET CLUB -->
+
+            <!-- ROCKET -->
 
             <div class="project-card">
 
@@ -858,13 +1487,14 @@
                 </div>
 
 
-                <h3>Rocket Club — Secretary</h3>
+                <h3>
+                    Rocket Club — Secretary
+                </h3>
 
 
                 <p>
 
-                    Serving as Secretary of the Rocket Club,
-                    contributing to technical activities,
+                    Contributing to technical activities,
                     team coordination, and club initiatives.
 
                 </p>
@@ -881,6 +1511,7 @@
             </div>
 
 
+
             <!-- SKILLSPHERE -->
 
             <div class="project-card">
@@ -892,14 +1523,15 @@
                 </div>
 
 
-                <h3>Skillsphere Club</h3>
+                <h3>
+                    Skillsphere Club
+                </h3>
 
 
                 <p>
 
                     Contributing to technical and content-related
-                    activities while working with students on
-                    events, projects, and club initiatives.
+                    activities, events, projects, and club initiatives.
 
                 </p>
 
@@ -915,29 +1547,33 @@
 
             </div>
 
+
         </div>
 
     </section>
+
 
 
     <!-- =====================================================
                            PROJECTS
     ====================================================== -->
 
-    <section class="project" id="projects">
+    <section
+        class="project"
+        id="projects"
+    >
 
 
-        <!-- PROJECT BANNER -->
+        <h1>
 
-        <div class="projects-banner">
+            <span class="crack-symbol">
+                ✦
+            </span>
 
-            <img src="projects-banner.png"
-                alt="Featured Projects">
+            FEATURED PROJECTS
 
-        </div>
+        </h1>
 
-
-        <h1>FEATURED PROJECTS</h1>
 
         <hr>
 
@@ -955,6 +1591,7 @@
         </div>
 
 
+
         <div class="projects-container">
 
 
@@ -964,8 +1601,12 @@
 
             <div class="project-card">
 
-                <img src="mindora-preview.jpg"
-                    alt="Mindora AI">
+
+                <div class="project-mini-icon">
+
+                    <i class="fa-solid fa-brain"></i>
+
+                </div>
 
 
                 <h3>
@@ -995,9 +1636,11 @@
 
                 <div class="btns">
 
-                    <a href="https://github.com/yashasvitomar18/Mindora-AI.git"
+                    <a
+                        href="https://github.com/yashasvitomar18/Mindora-AI.git"
                         target="_blank"
-                        class="btn">
+                        class="btn"
+                    >
 
                         <i class="fa-brands fa-github"></i>
 
@@ -1007,17 +1650,23 @@
 
                 </div>
 
+
             </div>
 
 
+
             <!-- =================================================
-                         FRAUD DETECTION
+                          FRAUD DETECTION
             ================================================== -->
 
             <div class="project-card">
 
-                <img src="fraud-preview.jpg"
-                    alt="Fraud Detection">
+
+                <div class="project-mini-icon">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                </div>
 
 
                 <h3>
@@ -1027,8 +1676,8 @@
 
                 <p>
 
-                    End-to-end ML application for financial
-                    fraud detection featuring feature engineering,
+                    End-to-end ML application for financial fraud
+                    detection featuring feature engineering,
                     supervised learning, imbalanced-data handling,
                     and an interactive UI.
 
@@ -1047,9 +1696,11 @@
 
                 <div class="btns">
 
-                    <a href="https://github.com/yashasvitomar18/Fraud_Detection_Predictor.git"
+                    <a
+                        href="https://github.com/yashasvitomar18/Fraud_Detection_Predictor.git"
                         target="_blank"
-                        class="btn">
+                        class="btn"
+                    >
 
                         <i class="fa-brands fa-github"></i>
 
@@ -1059,7 +1710,9 @@
 
                 </div>
 
+
             </div>
+
 
 
             <!-- =================================================
@@ -1068,8 +1721,12 @@
 
             <div class="project-card">
 
-                <img src="rag-preview.jpg"
-                    alt="AI Video Assistant">
+
+                <div class="project-mini-icon">
+
+                    <i class="fa-solid fa-video"></i>
+
+                </div>
 
 
                 <h3>
@@ -1080,9 +1737,8 @@
                 <p>
 
                     Enables natural language interaction with
-                    video content. Uses Retrieval-Augmented
-                    Generation to generate context-aware answers
-                    grounded in video transcripts.
+                    video content using Retrieval-Augmented
+                    Generation to provide context-aware answers.
 
                 </p>
 
@@ -1099,9 +1755,11 @@
 
                 <div class="btns">
 
-                    <a href="https://github.com/yashasvitomar18/AI-Video-Assistant-With-RAG.git"
+                    <a
+                        href="https://github.com/yashasvitomar18/AI-Video-Assistant-With-RAG.git"
                         target="_blank"
-                        class="btn">
+                        class="btn"
+                    >
 
                         <i class="fa-brands fa-github"></i>
 
@@ -1111,7 +1769,9 @@
 
                 </div>
 
+
             </div>
+
 
 
             <!-- =================================================
@@ -1120,8 +1780,12 @@
 
             <div class="project-card">
 
-                <img src="facepay-preview.jpg"
-                    alt="FacePay AI">
+
+                <div class="project-mini-icon">
+
+                    <i class="fa-solid fa-face-smile"></i>
+
+                </div>
 
 
                 <h3>
@@ -1150,9 +1814,11 @@
 
                 <div class="btns">
 
-                    <a href="https://github.com/yashasvitomar18"
+                    <a
+                        href="https://github.com/yashasvitomar18"
                         target="_blank"
-                        class="btn">
+                        class="btn"
+                    >
 
                         <i class="fa-brands fa-github"></i>
 
@@ -1162,20 +1828,30 @@
 
                 </div>
 
+
             </div>
+
 
         </div>
 
     </section>
 
 
+
     <!-- =====================================================
-                             BLOG
+                           BLOG
     ====================================================== -->
 
-    <section class="services" id="blog">
+    <section
+        class="services"
+        id="blog"
+    >
 
-        <h1>BLOG & RESEARCH</h1>
+
+        <h1>
+            BLOG
+        </h1>
+
 
         <hr>
 
@@ -1184,207 +1860,141 @@
 
             <p>
 
-                Writing about AI/ML, research, hackathons,
-                projects, and things I learn while building.
+                Sharing my experiences, research journey,
+                and things I learn while building.
 
             </p>
 
         </div>
 
 
+
         <div class="projects-container">
 
 
-            <!-- SIH / RESEARCH -->
+            <!-- =================================================
+                         SIH EXPERIENCE
+            ================================================== -->
 
-            <a href="blogs/sih-research.html"
-                class="blog-card-link">
+            <a
+                href="blogs/sih.html"
+                class="blog-card-link"
+            >
 
                 <div class="project-card blog-card">
 
-                    <div class="service-icon">
 
-                        <i class="fa-solid fa-microscope"></i>
+                    <div class="blog-mini-icon">
+
+                        <i class="fa-solid fa-trophy"></i>
+
+                    </div>
+
+
+                    <span class="blog-category">
+
+                        HACKATHON
+
+                    </span>
+
+
+                    <h3>
+                        SIH Experience
+                    </h3>
+
+
+                    <p>
+
+                        My experience, learnings, problem-solving
+                        approach, and technical journey while
+                        working around Smart India Hackathon
+                        problem statements.
+
+                    </p>
+
+
+                    <div class="read-more">
+
+                        Read Article
+
+                        <i class="fa-solid fa-arrow-right"></i>
 
                     </div>
 
-
-                    <div class="blog-content">
-
-                        <span class="blog-category">
-                            RESEARCH & SIH
-                        </span>
-
-
-                        <h3>
-                            My SIH & Research Journey
-                        </h3>
-
-
-                        <p>
-
-                            Exploring real-world problem solving,
-                            hackathon problem statements, research,
-                            literature analysis, and technical
-                            documentation.
-
-                        </p>
-
-
-                        <div class="skills">
-
-                            <span>SIH</span>
-                            <span>Research</span>
-                            <span>AI/ML</span>
-                            <span>Computer Vision</span>
-
-                        </div>
-
-
-                        <div class="read-more">
-
-                            Read Article
-
-                            <i class="fa-solid fa-arrow-right"></i>
-
-                        </div>
-
-                    </div>
 
                 </div>
 
             </a>
 
 
-            <!-- RAG -->
 
-            <a href="blogs/rag.html"
-                class="blog-card-link">
+            <!-- =================================================
+                      RESEARCH PAPER JOURNEY
+            ================================================== -->
+
+            <a
+                href="blogs/research.html"
+                class="blog-card-link"
+            >
 
                 <div class="project-card blog-card">
 
-                    <div class="service-icon">
 
-                        <i class="fa-solid fa-robot"></i>
+                    <div class="blog-mini-icon">
+
+                        <i class="fa-solid fa-file-lines"></i>
+
+                    </div>
+
+
+                    <span class="blog-category">
+
+                        RESEARCH
+
+                    </span>
+
+
+                    <h3>
+                        Research Paper Journey
+                    </h3>
+
+
+                    <p>
+
+                        My experience of working on a research paper,
+                        from exploring the problem statement and
+                        literature to developing ideas and
+                        technical documentation.
+
+                    </p>
+
+
+                    <div class="read-more">
+
+                        Read Article
+
+                        <i class="fa-solid fa-arrow-right"></i>
 
                     </div>
 
-
-                    <div class="blog-content">
-
-                        <span class="blog-category">
-                            GENERATIVE AI
-                        </span>
-
-
-                        <h3>
-                            Understanding RAG & Generative AI
-                        </h3>
-
-
-                        <p>
-
-                            A practical introduction to
-                            Retrieval-Augmented Generation,
-                            embeddings, vector databases,
-                            and LLM applications.
-
-                        </p>
-
-
-                        <div class="skills">
-
-                            <span>RAG</span>
-                            <span>LLMs</span>
-                            <span>LangChain</span>
-
-                        </div>
-
-
-                        <div class="read-more">
-
-                            Read Article
-
-                            <i class="fa-solid fa-arrow-right"></i>
-
-                        </div>
-
-                    </div>
 
                 </div>
 
             </a>
 
-
-            <!-- FRAUD BLOG -->
-
-            <a href="blogs/fraud-detection.html"
-                class="blog-card-link">
-
-                <div class="project-card blog-card">
-
-                    <div class="service-icon">
-
-                        <i class="fa-solid fa-shield-halved"></i>
-
-                    </div>
-
-
-                    <div class="blog-content">
-
-                        <span class="blog-category">
-                            MACHINE LEARNING
-                        </span>
-
-
-                        <h3>
-                            Building a Fraud Detection System
-                        </h3>
-
-
-                        <p>
-
-                            Understanding the process of building
-                            an end-to-end fraud detection ML system,
-                            including preprocessing and handling
-                            imbalanced data.
-
-                        </p>
-
-
-                        <div class="skills">
-
-                            <span>Python</span>
-                            <span>Scikit-Learn</span>
-                            <span>Streamlit</span>
-
-                        </div>
-
-
-                        <div class="read-more">
-
-                            Read Article
-
-                            <i class="fa-solid fa-arrow-right"></i>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </a>
 
         </div>
 
     </section>
 
 
+
     <!-- =====================================================
-                            CONTACT
+                           CONTACT
     ====================================================== -->
 
     <section id="contact">
+
 
         <div class="contact-content">
 
@@ -1393,12 +2003,15 @@
 
             <div class="contact-info">
 
+
                 <h1 style="
-                    color: #ff4d6d;
-                    font-family: 'Orbitron', sans-serif;
-                    margin-bottom: 10px;
+                    color:#ff4d6d;
+                    font-family:'Orbitron',sans-serif;
+                    margin-bottom:10px;
                 ">
+
                     GET IN TOUCH
+
                 </h1>
 
 
@@ -1414,8 +2027,6 @@
                 <div class="contact-details">
 
 
-                    <!-- EMAIL -->
-
                     <div class="contact-item">
 
                         <i class="fa-solid fa-envelope"></i>
@@ -1427,8 +2038,6 @@
                     </div>
 
 
-                    <!-- LOCATION -->
-
                     <div class="contact-item">
 
                         <i class="fa-solid fa-location-dot"></i>
@@ -1439,7 +2048,9 @@
 
                     </div>
 
+
                 </div>
+
 
 
                 <!-- SOCIAL LINKS -->
@@ -1447,59 +2058,64 @@
                 <div class="social-links">
 
 
-                    <!-- GITHUB -->
-
-                    <a href="https://github.com/yashasvitomar18"
+                    <a
+                        href="https://github.com/yashasvitomar18"
                         target="_blank"
-                        class="social-link">
+                        class="social-link"
+                    >
 
                         <i class="fa-brands fa-github"></i>
 
                     </a>
 
 
-                    <!-- LINKEDIN -->
-
-                    <a href="https://www.linkedin.com/in/yashasvitomar"
+                    <a
+                        href="https://www.linkedin.com/in/yashasvitomar"
                         target="_blank"
-                        class="social-link">
+                        class="social-link"
+                    >
 
                         <i class="fa-brands fa-linkedin"></i>
 
                     </a>
 
 
-                    <!-- LEETCODE -->
-
-                    <a href="https://leetcode.com/u/yashasvitomar18/"
+                    <a
+                        href="https://leetcode.com/u/yashasvitomar18/"
                         target="_blank"
-                        class="social-link">
+                        class="social-link"
+                    >
 
                         <i class="fa-solid fa-code"></i>
 
                     </a>
 
 
-                    <!-- X -->
-
-                    <a href="https://x.com/just_yashasvi"
+                    <a
+                        href="https://x.com/just_yashasvi"
                         target="_blank"
-                        class="social-link">
+                        class="social-link"
+                    >
 
                         <i class="fa-brands fa-x-twitter"></i>
 
                     </a>
 
+
                 </div>
+
 
             </div>
 
 
+
             <!-- CONTACT FORM -->
 
-            <form class="contact-form"
+            <form
+                class="contact-form"
                 action="#"
-                method="POST">
+                method="POST"
+            >
 
 
                 <div class="form-group">
@@ -1508,7 +2124,8 @@
                         type="text"
                         name="name"
                         placeholder="Your Name"
-                        required>
+                        required
+                    >
 
                 </div>
 
@@ -1519,7 +2136,8 @@
                         type="email"
                         name="email"
                         placeholder="Your Email"
-                        required>
+                        required
+                    >
 
                 </div>
 
@@ -1530,7 +2148,8 @@
                         name="message"
                         rows="5"
                         placeholder="Your Message"
-                        required></textarea>
+                        required
+                    ></textarea>
 
                 </div>
 
@@ -1538,28 +2157,40 @@
                 <button
                     type="submit"
                     class="btn-home1 glow-genz-button"
-                    style="width: 100%;">
+                    style="width:100%;"
+                >
+
+                    <i class="fa-solid fa-paper-plane"></i>
 
                     Send Message
 
                 </button>
 
+
             </form>
+
 
         </div>
 
     </section>
 
 
+
     <!-- =====================================================
-                            FOOTER
+                           FOOTER
     ====================================================== -->
 
     <footer>
 
         <p>
 
-            © 2026 Yashasvi Tomar. All rights reserved.
+            © 2026
+
+            <span style="color:#ff4d6d;">
+                Yashasvi Tomar
+            </span>.
+
+            All rights reserved.
 
         </p>
 
