@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
 
     <meta name="viewport"
@@ -11,29 +12,44 @@
         Yashasvi Tomar | AI/ML & Data Science Engineer
     </title>
 
-    <!-- GOOGLE FONTS -->
+
+    <!-- =====================================================
+                         GOOGLE FONTS
+    ====================================================== -->
+
     <link
         href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Orbitron:wght@500;600;700&family=Poppins:wght@300;400;500;600&family=Raleway:wght@600;700&display=swap"
-        rel="stylesheet">
-
-    <!-- FONT AWESOME -->
-    <link
         rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- MAIN CSS -->
-    <link rel="stylesheet" href="style.css">
+    >
 
 
     <!-- =====================================================
-                     EXTRA HERO / BLOG CSS
+                         FONT AWESOME
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    >
+
+
+    <!-- =====================================================
+                         MAIN CSS
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+
+    <!-- =====================================================
+                         HERO CSS
     ====================================================== -->
 
     <style>
 
-        /* =====================================================
-                         HERO METRICS
-        ====================================================== */
+        /* HERO METRICS */
 
         .hero-metrics {
             display: flex;
@@ -43,9 +59,7 @@
         }
 
 
-        /* =====================================================
-                         PHOTO + ORBIT
-        ====================================================== */
+        /* HERO PHOTO CONTAINER */
 
         .hero-orbit-wrapper {
             width: 240px;
@@ -55,105 +69,21 @@
         }
 
 
+        /* ROTATING ORBIT REMOVED */
+
         .hero-orbit {
-            width: 240px;
-            height: 240px;
-            position: absolute;
-            inset: 0;
-            border-radius: 50%;
-
-            border: 1px solid rgba(255,77,109,.35);
-
-            animation:
-                spin 16s linear infinite;
+            display: none;
         }
 
 
-        .hero-orbit i {
-            position: absolute;
-
-            background: #14060c;
-            color: #ff4d6d;
-
-            padding: 8px;
-            border-radius: 50%;
-
-            font-size: 13px;
-
-            box-shadow:
-                0 0 14px rgba(255,77,109,.55);
-
-            z-index: 3;
-        }
-
-
-        /* IMAGE 1 — ORBIT IMAGE */
-
-        .hero-orbit-image {
-            position: absolute;
-
-            width: 38px;
-            height: 38px;
-
-            object-fit: contain;
-
-            top: -18px;
-            left: 50%;
-
-            transform: translateX(-50%);
-
-            z-index: 4;
-
-            filter:
-                drop-shadow(0 0 10px rgba(255,77,109,.7));
-        }
-
-
-        .hero-i1 {
-            top: -8px;
-            left: 50%;
-
-            transform:
-                translateX(-50%);
-        }
-
-
-        .hero-i2 {
-            right: -8px;
-            top: 50%;
-
-            transform:
-                translateY(-50%);
-        }
-
-
-        .hero-i3 {
-            bottom: -8px;
-            left: 50%;
-
-            transform:
-                translateX(-50%);
-        }
-
-
-        .hero-i4 {
-            left: -8px;
-            top: 50%;
-
-            transform:
-                translateY(-50%);
-        }
-
-
-        /* =====================================================
-                         IMAGE 2 — CENTER PHOTO
-        ====================================================== */
+        /* IMAGE 2 - HERO CENTER PHOTO */
 
         .hero-photo {
+
             position: absolute;
 
-            width: 140px;
-            height: 140px;
+            width: 240px;
+            height: 240px;
 
             top: 50%;
             left: 50%;
@@ -166,19 +96,25 @@
             overflow: hidden;
 
             border:
-                3px solid #ff4d6d;
+                3px solid
+                #ff4d6d;
 
             box-shadow:
-                0 0 20px rgba(255,77,109,.7),
-                0 0 45px rgba(255,0,80,.35);
+                0 0 25px
+                rgba(255,77,109,.75),
+
+                0 0 55px
+                rgba(255,0,80,.4);
+
+            background:
+                #14060c;
 
             z-index: 5;
-
-            background: #14060c;
         }
 
 
         .hero-photo img {
+
             width: 100%;
             height: 100%;
 
@@ -189,13 +125,15 @@
 
 
         /* =====================================================
-                         HORIZONTAL STAT ROW
+                         HORIZONTAL STATS
         ====================================================== */
 
         .hero-stat-row {
+
             display: flex;
 
             align-items: center;
+
             justify-content: center;
 
             gap: 0;
@@ -203,6 +141,7 @@
 
 
         .hero-stat {
+
             min-width: 105px;
 
             padding:
@@ -217,67 +156,89 @@
 
 
         .hero-stat:last-child {
-            border-right: none;
+
+            border-right:
+                none;
         }
 
 
         .hero-stat h4 {
+
             font-family:
                 "Orbitron",
                 sans-serif;
 
             font-size: 25px;
 
-            color: #ffffff;
+            color:
+                #ffffff;
 
-            margin-bottom: 5px;
+            margin-bottom:
+                5px;
         }
 
 
         .hero-stat p {
-            font-size: 11px;
 
-            color: #bdbdbd;
+            font-size:
+                11px;
 
-            margin: 0;
+            color:
+                #bdbdbd;
+
+            margin:
+                0;
         }
 
-
-        /* =====================================================
-                         METRICS QUOTE
-        ====================================================== */
 
         .metrics-quote {
-            margin-top: 25px;
 
-            text-align: center;
+            margin-top:
+                25px;
 
-            font-size: 12px;
+            text-align:
+                center;
 
-            color: #bdbdbd;
+            font-size:
+                12px;
 
-            font-style: italic;
+            color:
+                #bdbdbd;
+
+            font-style:
+                italic;
         }
 
 
         /* =====================================================
-                         PROJECT SMALL ICON
+                         PROJECT ICON
         ====================================================== */
 
         .project-mini-icon {
-            width: 38px;
-            height: 38px;
 
-            border-radius: 12px;
+            width:
+                38px;
 
-            display: flex;
+            height:
+                38px;
 
-            align-items: center;
-            justify-content: center;
+            border-radius:
+                12px;
 
-            margin-bottom: 14px;
+            display:
+                flex;
 
-            color: #ff4d6d;
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            margin-bottom:
+                14px;
+
+            color:
+                #ff4d6d;
 
             background:
                 rgba(255,77,109,.10);
@@ -290,25 +251,32 @@
                 0 0 15px
                 rgba(255,77,109,.15);
 
-            font-size: 17px;
+            font-size:
+                17px;
         }
 
 
         /* =====================================================
-                         BLOG CARDS
+                         BLOG
         ====================================================== */
 
         .blog-card-link {
-            text-decoration: none;
 
-            color: inherit;
+            text-decoration:
+                none;
 
-            display: block;
+            color:
+                inherit;
+
+            display:
+                block;
         }
 
 
         .blog-card {
-            cursor: pointer;
+
+            cursor:
+                pointer;
 
             transition:
                 .35s ease;
@@ -316,25 +284,37 @@
 
 
         .blog-card:hover {
+
             transform:
                 translateY(-8px);
         }
 
 
         .blog-mini-icon {
-            width: 50px;
-            height: 50px;
 
-            border-radius: 15px;
+            width:
+                50px;
 
-            display: flex;
+            height:
+                50px;
 
-            align-items: center;
-            justify-content: center;
+            border-radius:
+                15px;
 
-            margin-bottom: 18px;
+            display:
+                flex;
 
-            color: #ff4d6d;
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            margin-bottom:
+                18px;
+
+            color:
+                #ff4d6d;
 
             background:
                 rgba(255,77,109,.10);
@@ -343,61 +323,86 @@
                 1px solid
                 rgba(255,77,109,.30);
 
-            font-size: 21px;
+            font-size:
+                21px;
         }
 
 
         .blog-category {
-            display: inline-block;
 
-            font-size: 10px;
+            display:
+                inline-block;
 
-            letter-spacing: 2px;
+            font-size:
+                10px;
 
-            color: #ff4d6d;
+            letter-spacing:
+                2px;
 
-            margin-bottom: 10px;
+            color:
+                #ff4d6d;
+
+            margin-bottom:
+                10px;
         }
 
 
         .read-more {
-            margin-top: 18px;
 
-            color: #ff4d6d;
+            margin-top:
+                18px;
 
-            font-size: 13px;
+            color:
+                #ff4d6d;
 
-            font-weight: 600;
+            font-size:
+                13px;
 
-            display: inline-flex;
+            font-weight:
+                600;
 
-            gap: 8px;
+            display:
+                inline-flex;
 
-            align-items: center;
+            gap:
+                8px;
 
-            transition: .3s;
+            align-items:
+                center;
+
+            transition:
+                .3s;
         }
 
 
-        .blog-card:hover .read-more {
-            gap: 14px;
+        .blog-card:hover
+        .read-more {
+
+            gap:
+                14px;
         }
 
 
         /* =====================================================
-                         RESPONSIVE HERO
+                         RESPONSIVE
         ====================================================== */
 
         @media (max-width: 900px) {
 
             .hero-metrics {
-                flex-direction: column;
-                gap: 25px;
+
+                flex-direction:
+                    column;
+
+                gap:
+                    25px;
             }
 
 
             .hero-stat-row {
-                width: 100%;
+
+                width:
+                    100%;
             }
         }
 
@@ -405,25 +410,29 @@
         @media (max-width: 500px) {
 
             .hero-orbit-wrapper {
-                width: 200px;
-                height: 200px;
-            }
 
+                width:
+                    200px;
 
-            .hero-orbit {
-                width: 200px;
-                height: 200px;
+                height:
+                    200px;
             }
 
 
             .hero-photo {
-                width: 120px;
-                height: 120px;
+
+                width:
+                    200px;
+
+                height:
+                    200px;
             }
 
 
             .hero-stat {
-                min-width: auto;
+
+                min-width:
+                    auto;
 
                 padding:
                     0 12px;
@@ -431,7 +440,9 @@
 
 
             .hero-stat h4 {
-                font-size: 19px;
+
+                font-size:
+                    19px;
             }
         }
 
@@ -444,7 +455,7 @@
 
 
     <!-- =====================================================
-                           NAVIGATION
+                         NAVIGATION
     ====================================================== -->
 
     <header>
@@ -455,76 +466,94 @@
 
                 <ul class="ul-list">
 
+
                     <li class="active">
+
                         <i class="fa-solid fa-house"></i>
 
                         <a href="#intro">
                             Home
                         </a>
+
                     </li>
 
 
                     <li>
+
                         <i class="fa-solid fa-user"></i>
 
                         <a href="#about">
                             About
                         </a>
+
                     </li>
 
 
                     <li>
+
                         <i class="fa-solid fa-code"></i>
 
                         <a href="#skills">
                             Tech Stack
                         </a>
+
                     </li>
 
 
                     <li>
+
                         <i class="fa-solid fa-chart-line"></i>
 
                         <a href="#data-analytics">
                             Analytics
                         </a>
+
                     </li>
 
 
                     <li>
+
                         <i class="fa-solid fa-briefcase"></i>
 
                         <a href="#experience">
                             Experience
                         </a>
+
                     </li>
 
 
                     <li>
+
                         <i class="fa-solid fa-folder-open"></i>
 
                         <a href="#projects">
                             Projects
                         </a>
+
                     </li>
 
 
                     <li>
+
                         <i class="fa-solid fa-newspaper"></i>
 
                         <a href="#blog">
                             Blog
                         </a>
+
                     </li>
 
 
                     <li>
+
                         <i class="fa-solid fa-envelope"></i>
 
                         <a href="#contact">
                             Contact
                         </a>
+
                     </li>
+
 
                 </ul>
 
@@ -537,7 +566,7 @@
 
 
     <!-- =====================================================
-                           HERO SECTION
+                         HERO SECTION
     ====================================================== -->
 
     <section id="intro">
@@ -570,23 +599,29 @@
                 <div class="content">
 
 
-                    <!-- =================================================
-                               LEFT HERO
-                    ================================================== -->
+                    <!-- LEFT -->
 
                     <div class="left">
 
+
                         <h1>
-                            Yashasvi Tomar<span class="dot">.</span>
+
+                            Yashasvi Tomar
+
+                            <span class="dot">
+                                .
+                            </span>
+
                         </h1>
 
 
                         <p class="desc">
 
-                            Electronics Engineering student at Madhav
-                            Institute of Technology & Science (2024–2028),
-                            passionate about Machine Learning, Deep Learning,
-                            Generative AI, RAG, Computer Vision, Data Science,
+                            Electronics Engineering student at
+                            Madhav Institute of Technology & Science
+                            (2024–2028), passionate about Machine
+                            Learning, Deep Learning, Generative AI,
+                            RAG, Computer Vision, Data Science,
                             and modern web development.
 
                         </p>
@@ -606,6 +641,7 @@
 
 
                         <div class="buttons">
+
 
                             <a
                                 href="#projects"
@@ -630,17 +666,18 @@
 
                             </a>
 
+
                         </div>
+
 
                     </div>
 
 
 
-                    <!-- =================================================
-                               RIGHT METRICS
-                    ================================================== -->
+                    <!-- RIGHT -->
 
                     <div class="right">
+
 
                         <div class="right-head">
 
@@ -655,50 +692,13 @@
                         </div>
 
 
+
                         <div class="hero-metrics">
 
 
-                            <!-- ORBIT + PHOTO -->
+                            <!-- IMAGE 2 -->
 
                             <div class="hero-orbit-wrapper">
-
-
-                                <div class="hero-orbit">
-
-
-                                    <!-- IMAGE 1 -->
-
-                                    <img
-                                        src="image1.png"
-                                        class="hero-orbit-image"
-                                        alt=""
-                                    >
-
-
-                                    <i
-                                        class="fa-solid fa-brain hero-i1"
-                                    ></i>
-
-
-                                    <i
-                                        class="fa-solid fa-database hero-i2"
-                                    ></i>
-
-
-                                    <i
-                                        class="fa-solid fa-eye hero-i3"
-                                    ></i>
-
-
-                                    <i
-                                        class="fa-solid fa-code hero-i4"
-                                    ></i>
-
-
-                                </div>
-
-
-                                <!-- IMAGE 2 -->
 
                                 <div class="hero-photo">
 
@@ -709,16 +709,14 @@
 
                                 </div>
 
-
                             </div>
 
 
 
-                            <!-- =================================================
-                                  HORIZONTAL STATS
-                            ================================================== -->
+                            <!-- STATS -->
 
                             <div>
+
 
                                 <div class="hero-stat-row">
 
@@ -771,15 +769,18 @@
 
                                 </p>
 
+
                             </div>
 
 
                         </div>
 
+
                     </div>
 
 
                 </div>
+
 
             </div>
 
@@ -790,7 +791,7 @@
 
 
     <!-- =====================================================
-                           ABOUT SECTION
+                         ABOUT
     ====================================================== -->
 
     <section
@@ -836,7 +837,7 @@
 
 
                 <img
-                    src="image3.png"
+                    src="image 3.png"
                     alt="Yashasvi Tomar"
                 >
 
@@ -844,9 +845,10 @@
 
 
 
-            <!-- TEXT -->
+            <!-- ABOUT TEXT -->
 
             <div class="about-text">
+
 
                 <h3>
                     About Me
@@ -886,14 +888,16 @@
 
             </div>
 
+
         </div>
+
 
     </section>
 
 
 
     <!-- =====================================================
-                           TECH STACK
+                         TECH STACK
     ====================================================== -->
 
     <section
@@ -929,7 +933,7 @@
             <div class="services-grid">
 
 
-                <!-- AI / ML -->
+                <!-- AI ML -->
 
                 <div class="service-card">
 
@@ -1167,12 +1171,13 @@
 
         </div>
 
+
     </section>
 
 
 
     <!-- =====================================================
-                         DATA ANALYTICS
+                       DATA ANALYTICS
     ====================================================== -->
 
     <section
@@ -1364,12 +1369,13 @@
 
         </div>
 
+
     </section>
 
 
 
     <!-- =====================================================
-                   EXPERIENCE & LEADERSHIP
+                  EXPERIENCE & LEADERSHIP
     ====================================================== -->
 
     <section
@@ -1550,12 +1556,13 @@
 
         </div>
 
+
     </section>
 
 
 
     <!-- =====================================================
-                           PROJECTS
+                         PROJECTS
     ====================================================== -->
 
     <section
@@ -1595,12 +1602,9 @@
         <div class="projects-container">
 
 
-            <!-- =================================================
-                              MINDORA
-            ================================================== -->
+            <!-- MINDORA -->
 
             <div class="project-card">
-
 
                 <div class="project-mini-icon">
 
@@ -1650,17 +1654,13 @@
 
                 </div>
 
-
             </div>
 
 
 
-            <!-- =================================================
-                          FRAUD DETECTION
-            ================================================== -->
+            <!-- FRAUD -->
 
             <div class="project-card">
-
 
                 <div class="project-mini-icon">
 
@@ -1710,17 +1710,13 @@
 
                 </div>
 
-
             </div>
 
 
 
-            <!-- =================================================
-                         AI VIDEO ASSISTANT
-            ================================================== -->
+            <!-- AI VIDEO -->
 
             <div class="project-card">
-
 
                 <div class="project-mini-icon">
 
@@ -1769,17 +1765,13 @@
 
                 </div>
 
-
             </div>
 
 
 
-            <!-- =================================================
-                              FACEPAY
-            ================================================== -->
+            <!-- FACEPAY -->
 
             <div class="project-card">
-
 
                 <div class="project-mini-icon">
 
@@ -1828,11 +1820,11 @@
 
                 </div>
 
-
             </div>
 
 
         </div>
+
 
     </section>
 
@@ -1872,9 +1864,7 @@
         <div class="projects-container">
 
 
-            <!-- =================================================
-                         SIH EXPERIENCE
-            ================================================== -->
+            <!-- SIH -->
 
             <a
                 href="blogs/sih.html"
@@ -1928,9 +1918,7 @@
 
 
 
-            <!-- =================================================
-                      RESEARCH PAPER JOURNEY
-            ================================================== -->
+            <!-- RESEARCH -->
 
             <a
                 href="blogs/research.html"
@@ -1984,6 +1972,7 @@
 
 
         </div>
+
 
     </section>
 
@@ -2171,6 +2160,7 @@
 
 
         </div>
+
 
     </section>
 
