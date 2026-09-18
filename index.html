@@ -5,51 +5,30 @@
 
     <meta charset="UTF-8">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>
-        Yashasvi Tomar | AI/ML & Data Science Engineer
-    </title>
+    <title>Yashasvi Tomar | AI/ML & Data Science Engineer</title>
 
-
-    <!-- =====================================================
-                         GOOGLE FONTS
-    ====================================================== -->
-
+    <!-- GOOGLE FONTS -->
     <link
         href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Orbitron:wght@500;600;700&family=Poppins:wght@300;400;500;600&family=Raleway:wght@600;700&display=swap"
         rel="stylesheet"
     >
 
-
-    <!-- =====================================================
-                         FONT AWESOME
-    ====================================================== -->
-
+    <!-- FONT AWESOME -->
     <link
         rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     >
 
-
-    <!-- =====================================================
-                         MAIN CSS
-    ====================================================== -->
-
-    <link
-        rel="stylesheet"
-        href="style.css"
-    >
-
-
-    <!-- =====================================================
-                         HERO CSS
-    ====================================================== -->
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="style.css">
 
     <style>
 
-        /* HERO METRICS */
+        /* ==============================
+           HERO
+        ============================== */
 
         .hero-metrics {
             display: flex;
@@ -58,9 +37,6 @@
             margin-top: 10px;
         }
 
-
-        /* HERO PHOTO CONTAINER */
-
         .hero-orbit-wrapper {
             width: 240px;
             height: 240px;
@@ -68,382 +44,225 @@
             flex-shrink: 0;
         }
 
-
-        /* ROTATING ORBIT REMOVED */
-
-        .hero-orbit {
-            display: none;
-        }
-
-
-        /* IMAGE 2 - HERO CENTER PHOTO */
-
         .hero-photo {
-
             position: absolute;
-
             width: 240px;
             height: 240px;
-
             top: 50%;
             left: 50%;
-
-            transform:
-                translate(-50%, -50%);
-
+            transform: translate(-50%, -50%);
             border-radius: 50%;
-
             overflow: hidden;
-
-            border:
-                3px solid
-                #ff4d6d;
-
+            border: 3px solid #ff4d6d;
             box-shadow:
-                0 0 25px
-                rgba(255,77,109,.75),
-
-                0 0 55px
-                rgba(255,0,80,.4);
-
-            background:
-                #14060c;
-
+                0 0 25px rgba(255, 77, 109, .75),
+                0 0 55px rgba(255, 0, 80, .4);
+            background: #14060c;
             z-index: 5;
         }
 
-
         .hero-photo img {
-
             width: 100%;
             height: 100%;
-
             object-fit: cover;
-
             display: block;
         }
 
-
-        /* =====================================================
-                         HORIZONTAL STATS
-        ====================================================== */
-
         .hero-stat-row {
-
             display: flex;
-
             align-items: center;
-
             justify-content: center;
-
             gap: 0;
         }
 
-
         .hero-stat {
-
             min-width: 105px;
-
-            padding:
-                0 22px;
-
+            padding: 0 22px;
             text-align: center;
-
-            border-right:
-                1px solid
-                rgba(255,77,109,.35);
+            border-right: 1px solid rgba(255, 77, 109, .35);
         }
-
 
         .hero-stat:last-child {
-
-            border-right:
-                none;
+            border-right: none;
         }
-
 
         .hero-stat h4 {
-
-            font-family:
-                "Orbitron",
-                sans-serif;
-
+            font-family: "Orbitron", sans-serif;
             font-size: 25px;
-
-            color:
-                #ffffff;
-
-            margin-bottom:
-                5px;
+            color: #ffffff;
+            margin-bottom: 5px;
         }
-
 
         .hero-stat p {
-
-            font-size:
-                11px;
-
-            color:
-                #bdbdbd;
-
-            margin:
-                0;
+            font-size: 11px;
+            color: #bdbdbd;
+            margin: 0;
         }
-
 
         .metrics-quote {
-
-            margin-top:
-                25px;
-
-            text-align:
-                center;
-
-            font-size:
-                12px;
-
-            color:
-                #bdbdbd;
-
-            font-style:
-                italic;
+            margin-top: 25px;
+            text-align: center;
+            font-size: 12px;
+            color: #bdbdbd;
+            font-style: italic;
         }
 
 
-        /* =====================================================
-                         PROJECT ICON
-        ====================================================== */
+        /* ==============================
+           PROJECT ICON
+        ============================== */
 
         .project-mini-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 12px;
 
-            width:
-                38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
 
-            height:
-                38px;
+            margin-bottom: 14px;
 
-            border-radius:
-                12px;
+            color: #ff4d6d;
 
-            display:
-                flex;
+            background: rgba(255, 77, 109, .10);
 
-            align-items:
-                center;
-
-            justify-content:
-                center;
-
-            margin-bottom:
-                14px;
-
-            color:
-                #ff4d6d;
-
-            background:
-                rgba(255,77,109,.10);
-
-            border:
-                1px solid
-                rgba(255,77,109,.30);
+            border: 1px solid rgba(255, 77, 109, .30);
 
             box-shadow:
-                0 0 15px
-                rgba(255,77,109,.15);
+                0 0 15px rgba(255, 77, 109, .15);
 
-            font-size:
-                17px;
+            font-size: 17px;
         }
 
 
-        /* =====================================================
-                         BLOG
-        ====================================================== */
+        /* ==============================
+           BLOG
+        ============================== */
 
         .blog-card-link {
-
-            text-decoration:
-                none;
-
-            color:
-                inherit;
-
-            display:
-                block;
+            text-decoration: none;
+            color: inherit;
+            display: block;
         }
-
 
         .blog-card {
-
-            cursor:
-                pointer;
-
-            transition:
-                .35s ease;
+            cursor: pointer;
+            transition: .35s ease;
         }
-
 
         .blog-card:hover {
-
-            transform:
-                translateY(-8px);
+            transform: translateY(-8px);
         }
-
 
         .blog-mini-icon {
+            width: 50px;
+            height: 50px;
 
-            width:
-                50px;
+            border-radius: 15px;
 
-            height:
-                50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
 
-            border-radius:
-                15px;
+            margin-bottom: 18px;
 
-            display:
-                flex;
+            color: #ff4d6d;
 
-            align-items:
-                center;
+            background: rgba(255, 77, 109, .10);
 
-            justify-content:
-                center;
+            border: 1px solid rgba(255, 77, 109, .30);
 
-            margin-bottom:
-                18px;
-
-            color:
-                #ff4d6d;
-
-            background:
-                rgba(255,77,109,.10);
-
-            border:
-                1px solid
-                rgba(255,77,109,.30);
-
-            font-size:
-                21px;
+            font-size: 21px;
         }
-
 
         .blog-category {
+            display: inline-block;
 
-            display:
-                inline-block;
+            font-size: 10px;
 
-            font-size:
-                10px;
+            letter-spacing: 2px;
 
-            letter-spacing:
-                2px;
+            color: #ff4d6d;
 
-            color:
-                #ff4d6d;
-
-            margin-bottom:
-                10px;
+            margin-bottom: 10px;
         }
-
 
         .read-more {
+            margin-top: 18px;
 
-            margin-top:
-                18px;
+            color: #ff4d6d;
 
-            color:
-                #ff4d6d;
+            font-size: 13px;
 
-            font-size:
-                13px;
+            font-weight: 600;
 
-            font-weight:
-                600;
+            display: inline-flex;
 
-            display:
-                inline-flex;
+            gap: 8px;
 
-            gap:
-                8px;
+            align-items: center;
 
-            align-items:
-                center;
+            transition: .3s;
+        }
 
-            transition:
-                .3s;
+        .blog-card:hover .read-more {
+            gap: 14px;
         }
 
 
-        .blog-card:hover
-        .read-more {
+        /* ==============================
+           CONTACT
+        ============================== */
 
-            gap:
-                14px;
+        .contact-form input,
+        .contact-form textarea {
+            font-family: "Poppins", sans-serif;
+        }
+
+        .social-link {
+            text-decoration: none;
         }
 
 
-        /* =====================================================
-                         RESPONSIVE
-        ====================================================== */
+        /* ==============================
+           RESPONSIVE
+        ============================== */
 
         @media (max-width: 900px) {
 
             .hero-metrics {
-
-                flex-direction:
-                    column;
-
-                gap:
-                    25px;
+                flex-direction: column;
+                gap: 25px;
             }
-
 
             .hero-stat-row {
-
-                width:
-                    100%;
+                width: 100%;
             }
-        }
 
+        }
 
         @media (max-width: 500px) {
 
             .hero-orbit-wrapper {
-
-                width:
-                    200px;
-
-                height:
-                    200px;
+                width: 200px;
+                height: 200px;
             }
-
 
             .hero-photo {
-
-                width:
-                    200px;
-
-                height:
-                    200px;
+                width: 200px;
+                height: 200px;
             }
-
 
             .hero-stat {
-
-                min-width:
-                    auto;
-
-                padding:
-                    0 12px;
+                min-width: auto;
+                padding: 0 12px;
             }
-
 
             .hero-stat h4 {
-
-                font-size:
-                    19px;
+                font-size: 19px;
             }
+
         }
 
     </style>
@@ -455,7 +274,7 @@
 
 
     <!-- =====================================================
-                         NAVIGATION
+                         HEADER
     ====================================================== -->
 
     <header>
@@ -466,94 +285,45 @@
 
                 <ul class="ul-list">
 
-
                     <li class="active">
-
                         <i class="fa-solid fa-house"></i>
-
-                        <a href="#intro">
-                            Home
-                        </a>
-
+                        <a href="#intro">Home</a>
                     </li>
 
-
                     <li>
-
                         <i class="fa-solid fa-user"></i>
-
-                        <a href="#about">
-                            About
-                        </a>
-
+                        <a href="#about">About</a>
                     </li>
 
-
                     <li>
-
                         <i class="fa-solid fa-code"></i>
-
-                        <a href="#skills">
-                            Tech Stack
-                        </a>
-
+                        <a href="#skills">Tech Stack</a>
                     </li>
 
-
                     <li>
-
                         <i class="fa-solid fa-chart-line"></i>
-
-                        <a href="#data-analytics">
-                            Analytics
-                        </a>
-
+                        <a href="#data-analytics">Analytics</a>
                     </li>
 
-
                     <li>
-
                         <i class="fa-solid fa-briefcase"></i>
-
-                        <a href="#experience">
-                            Experience
-                        </a>
-
+                        <a href="#experience">Experience</a>
                     </li>
 
-
                     <li>
-
                         <i class="fa-solid fa-folder-open"></i>
-
-                        <a href="#projects">
-                            Projects
-                        </a>
-
+                        <a href="#projects">Projects</a>
                     </li>
 
-
                     <li>
-
                         <i class="fa-solid fa-newspaper"></i>
-
-                        <a href="#blog">
-                            Blog
-                        </a>
-
+                        <a href="#blog">Blog</a>
                     </li>
-
 
                     <li>
-
                         <i class="fa-solid fa-envelope"></i>
-
-                        <a href="#contact">
-                            Contact
-                        </a>
-
+                        <a href="#contact">Contact</a>
                     </li>
-
 
                 </ul>
 
@@ -566,7 +336,7 @@
 
 
     <!-- =====================================================
-                         HERO SECTION
+                         HERO
     ====================================================== -->
 
     <section id="intro">
@@ -576,21 +346,13 @@
             <div class="card fade-in">
 
 
-                <!-- TAGS -->
-
                 <div class="top-tags">
 
-                    <span>
-                        AI / ML DEVELOPER
-                    </span>
+                    <span>AI / ML DEVELOPER</span>
 
-                    <span>
-                        DATA ANALYST
-                    </span>
+                    <span>DATA ANALYST</span>
 
-                    <span>
-                        ELECTRONICS ENGINEER
-                    </span>
+                    <span>ELECTRONICS ENGINEER</span>
 
                 </div>
 
@@ -603,14 +365,11 @@
 
                     <div class="left">
 
-
                         <h1>
 
                             Yashasvi Tomar
 
-                            <span class="dot">
-                                .
-                            </span>
+                            <span class="dot">.</span>
 
                         </h1>
 
@@ -642,11 +401,7 @@
 
                         <div class="buttons">
 
-
-                            <a
-                                href="#projects"
-                                class="btn"
-                            >
+                            <a href="#projects" class="btn">
 
                                 <i class="fa-solid fa-rocket"></i>
 
@@ -655,10 +410,7 @@
                             </a>
 
 
-                            <a
-                                href="#contact"
-                                class="btn"
-                            >
+                            <a href="#contact" class="btn">
 
                                 <i class="fa-solid fa-paper-plane"></i>
 
@@ -666,9 +418,7 @@
 
                             </a>
 
-
                         </div>
-
 
                     </div>
 
@@ -678,25 +428,17 @@
 
                     <div class="right">
 
-
                         <div class="right-head">
 
-                            <span>
-                                METRICS
-                            </span>
+                            <span>METRICS</span>
 
-                            <span class="online">
-                                ● ACTIVE
-                            </span>
+                            <span class="online">● ACTIVE</span>
 
                         </div>
 
 
-
                         <div class="hero-metrics">
 
-
-                            <!-- IMAGE 2 -->
 
                             <div class="hero-orbit-wrapper">
 
@@ -713,49 +455,34 @@
 
 
 
-                            <!-- STATS -->
-
                             <div>
-
 
                                 <div class="hero-stat-row">
 
 
                                     <div class="hero-stat">
 
-                                        <h4>
-                                            7.82
-                                        </h4>
+                                        <h4>7.82</h4>
 
-                                        <p>
-                                            CGPA
-                                        </p>
+                                        <p>CGPA</p>
 
                                     </div>
 
 
                                     <div class="hero-stat">
 
-                                        <h4>
-                                            100+
-                                        </h4>
+                                        <h4>100+</h4>
 
-                                        <p>
-                                            LeetCode
-                                        </p>
+                                        <p>LeetCode</p>
 
                                     </div>
 
 
                                     <div class="hero-stat">
 
-                                        <h4>
-                                            3rd
-                                        </h4>
+                                        <h4>3rd</h4>
 
-                                        <p>
-                                            Year
-                                        </p>
+                                        <p>Year</p>
 
                                     </div>
 
@@ -769,18 +496,13 @@
 
                                 </p>
 
-
                             </div>
-
 
                         </div>
 
-
                     </div>
 
-
                 </div>
-
 
             </div>
 
@@ -794,21 +516,14 @@
                          ABOUT
     ====================================================== -->
 
-    <section
-        class="about"
-        id="about"
-    >
+    <section class="about" id="about">
 
 
         <div class="about-info">
 
-
             <div class="info-text">
 
-                <h5>
-                    BIOGRAPHY
-                </h5>
-
+                <h5>BIOGRAPHY</h5>
 
                 <p>
 
@@ -819,7 +534,6 @@
 
             </div>
 
-
         </div>
 
 
@@ -827,14 +541,14 @@
         <div class="about-info2">
 
 
-            <!-- IMAGE 3 -->
-
             <div class="photo-container">
 
                 <div class="tape tape1"></div>
 
                 <div class="tape tape2"></div>
 
+
+                <!-- ABOUT IMAGE -->
 
                 <img
                     src="image 3.png"
@@ -845,23 +559,19 @@
 
 
 
-            <!-- ABOUT TEXT -->
-
             <div class="about-text">
 
-
-                <h3>
-                    About Me
-                </h3>
+                <h3>About Me</h3>
 
 
                 <p>
 
                     I am a 3rd-year
-                    <span>
-                        Electronics Engineering
-                    </span>
+
+                    <span>Electronics Engineering</span>
+
                     student at
+
                     <span>
                         Madhav Institute of Technology and Science (MITS)
                     </span>.
@@ -885,31 +595,22 @@
 
                 </p>
 
-
             </div>
 
-
         </div>
-
 
     </section>
 
 
 
     <!-- =====================================================
-                         TECH STACK
+                       TECH STACK
     ====================================================== -->
 
-    <section
-        class="services"
-        id="skills"
-    >
+    <section class="services" id="skills">
 
 
-        <h1>
-            TECH STACK
-        </h1>
-
+        <h1>TECH STACK</h1>
 
         <hr>
 
@@ -944,9 +645,7 @@
                     </div>
 
 
-                    <h3>
-                        AI & Machine Learning
-                    </h3>
+                    <h3>AI & Machine Learning</h3>
 
 
                     <p>
@@ -972,7 +671,7 @@
 
 
 
-                <!-- GENERATIVE AI -->
+                <!-- GEN AI -->
 
                 <div class="service-card">
 
@@ -983,9 +682,7 @@
                     </div>
 
 
-                    <h3>
-                        Generative AI
-                    </h3>
+                    <h3>Generative AI</h3>
 
 
                     <p>
@@ -1021,9 +718,7 @@
                     </div>
 
 
-                    <h3>
-                        Full-Stack Development
-                    </h3>
+                    <h3>Full-Stack Development</h3>
 
 
                     <p>
@@ -1061,9 +756,7 @@
                     </div>
 
 
-                    <h3>
-                        Data & Databases
-                    </h3>
+                    <h3>Data & Databases</h3>
 
 
                     <p>
@@ -1101,9 +794,7 @@
                     </div>
 
 
-                    <h3>
-                        Tools & Platforms
-                    </h3>
+                    <h3>Tools & Platforms</h3>
 
 
                     <p>
@@ -1141,9 +832,7 @@
                     </div>
 
 
-                    <h3>
-                        Problem Solving
-                    </h3>
+                    <h3>Problem Solving</h3>
 
 
                     <p>
@@ -1171,7 +860,6 @@
 
         </div>
 
-
     </section>
 
 
@@ -1180,16 +868,10 @@
                        DATA ANALYTICS
     ====================================================== -->
 
-    <section
-        class="services"
-        id="data-analytics"
-    >
+    <section class="services" id="data-analytics">
 
 
-        <h1>
-            DATA ANALYTICS
-        </h1>
-
+        <h1>DATA ANALYTICS</h1>
 
         <hr>
 
@@ -1213,8 +895,6 @@
             <div class="services-grid">
 
 
-                <!-- SQL -->
-
                 <div class="service-card">
 
                     <div class="service-icon">
@@ -1224,9 +904,7 @@
                     </div>
 
 
-                    <h3>
-                        SQL & Data Querying
-                    </h3>
+                    <h3>SQL & Data Querying</h3>
 
 
                     <p>
@@ -1252,8 +930,6 @@
 
 
 
-                <!-- PYTHON -->
-
                 <div class="service-card">
 
                     <div class="service-icon">
@@ -1263,9 +939,7 @@
                     </div>
 
 
-                    <h3>
-                        Python Data Analysis
-                    </h3>
+                    <h3>Python Data Analysis</h3>
 
 
                     <p>
@@ -1290,8 +964,6 @@
 
 
 
-                <!-- VISUALIZATION -->
-
                 <div class="service-card">
 
                     <div class="service-icon">
@@ -1301,9 +973,7 @@
                     </div>
 
 
-                    <h3>
-                        Data Visualization
-                    </h3>
+                    <h3>Data Visualization</h3>
 
 
                     <p>
@@ -1328,8 +998,6 @@
 
 
 
-                <!-- EDA -->
-
                 <div class="service-card">
 
                     <div class="service-icon">
@@ -1339,9 +1007,7 @@
                     </div>
 
 
-                    <h3>
-                        Exploratory Data Analysis
-                    </h3>
+                    <h3>Exploratory Data Analysis</h3>
 
 
                     <p>
@@ -1369,25 +1035,18 @@
 
         </div>
 
-
     </section>
 
 
 
     <!-- =====================================================
-                  EXPERIENCE & LEADERSHIP
+                    EXPERIENCE & LEADERSHIP
     ====================================================== -->
 
-    <section
-        class="services"
-        id="experience"
-    >
+    <section class="services" id="experience">
 
 
-        <h1>
-            EXPERIENCE & LEADERSHIP
-        </h1>
-
+        <h1>EXPERIENCE & LEADERSHIP</h1>
 
         <hr>
 
@@ -1408,8 +1067,6 @@
         <div class="projects-container">
 
 
-            <!-- TNP -->
-
             <div class="project-card">
 
                 <div class="service-icon">
@@ -1419,9 +1076,7 @@
                 </div>
 
 
-                <h3>
-                    Training & Placement Cell
-                </h3>
+                <h3>Training & Placement Cell</h3>
 
 
                 <p>
@@ -1446,8 +1101,6 @@
 
 
 
-            <!-- STARTUP -->
-
             <div class="project-card">
 
                 <div class="service-icon">
@@ -1457,9 +1110,7 @@
                 </div>
 
 
-                <h3>
-                    Startup Cell
-                </h3>
+                <h3>Startup Cell</h3>
 
 
                 <p>
@@ -1482,8 +1133,6 @@
 
 
 
-            <!-- ROCKET -->
-
             <div class="project-card">
 
                 <div class="service-icon">
@@ -1493,9 +1142,7 @@
                 </div>
 
 
-                <h3>
-                    Rocket Club — Secretary
-                </h3>
+                <h3>Rocket Club — Secretary</h3>
 
 
                 <p>
@@ -1518,8 +1165,6 @@
 
 
 
-            <!-- SKILLSPHERE -->
-
             <div class="project-card">
 
                 <div class="service-icon">
@@ -1529,9 +1174,7 @@
                 </div>
 
 
-                <h3>
-                    Skillsphere Club
-                </h3>
+                <h3>Skillsphere Club</h3>
 
 
                 <p>
@@ -1556,7 +1199,6 @@
 
         </div>
 
-
     </section>
 
 
@@ -1565,17 +1207,12 @@
                          PROJECTS
     ====================================================== -->
 
-    <section
-        class="project"
-        id="projects"
-    >
+    <section class="project" id="projects">
 
 
         <h1>
 
-            <span class="crack-symbol">
-                ✦
-            </span>
+            <span class="crack-symbol">✦</span>
 
             FEATURED PROJECTS
 
@@ -1641,8 +1278,9 @@
                 <div class="btns">
 
                     <a
-                        href="https://github.com/yashasvitomar18/Mindora-AI.git"
+                        href="https://github.com/yashasvitomar18/Mindora-AI"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="btn"
                     >
 
@@ -1697,8 +1335,9 @@
                 <div class="btns">
 
                     <a
-                        href="https://github.com/yashasvitomar18/Fraud_Detection_Predictor.git"
+                        href="https://github.com/yashasvitomar18/Fraud_Detection_Predictor"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="btn"
                     >
 
@@ -1752,8 +1391,9 @@
                 <div class="btns">
 
                     <a
-                        href="https://github.com/yashasvitomar18/AI-Video-Assistant-With-RAG.git"
+                        href="https://github.com/yashasvitomar18/AI-Video-Assistant-With-RAG"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="btn"
                     >
 
@@ -1809,6 +1449,7 @@
                     <a
                         href="https://github.com/yashasvitomar18"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="btn"
                     >
 
@@ -1825,7 +1466,6 @@
 
         </div>
 
-
     </section>
 
 
@@ -1834,16 +1474,10 @@
                            BLOG
     ====================================================== -->
 
-    <section
-        class="services"
-        id="blog"
-    >
+    <section class="services" id="blog">
 
 
-        <h1>
-            BLOG
-        </h1>
-
+        <h1>BLOG</h1>
 
         <hr>
 
@@ -1873,7 +1507,6 @@
 
                 <div class="project-card blog-card">
 
-
                     <div class="blog-mini-icon">
 
                         <i class="fa-solid fa-trophy"></i>
@@ -1882,9 +1515,7 @@
 
 
                     <span class="blog-category">
-
                         HACKATHON
-
                     </span>
 
 
@@ -1911,7 +1542,6 @@
 
                     </div>
 
-
                 </div>
 
             </a>
@@ -1927,7 +1557,6 @@
 
                 <div class="project-card blog-card">
 
-
                     <div class="blog-mini-icon">
 
                         <i class="fa-solid fa-file-lines"></i>
@@ -1936,9 +1565,7 @@
 
 
                     <span class="blog-category">
-
                         RESEARCH
-
                     </span>
 
 
@@ -1965,7 +1592,6 @@
 
                     </div>
 
-
                 </div>
 
             </a>
@@ -1973,13 +1599,12 @@
 
         </div>
 
-
     </section>
 
 
 
     <!-- =====================================================
-                           CONTACT
+                         CONTACT
     ====================================================== -->
 
     <section id="contact">
@@ -2013,6 +1638,7 @@
                 </p>
 
 
+
                 <div class="contact-details">
 
 
@@ -2025,6 +1651,7 @@
                         </span>
 
                     </div>
+
 
 
                     <div class="contact-item">
@@ -2047,10 +1674,14 @@
                 <div class="social-links">
 
 
+                    <!-- GITHUB -->
+
                     <a
                         href="https://github.com/yashasvitomar18"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="social-link"
+                        aria-label="GitHub"
                     >
 
                         <i class="fa-brands fa-github"></i>
@@ -2058,10 +1689,15 @@
                     </a>
 
 
+
+                    <!-- LINKEDIN -->
+
                     <a
                         href="https://www.linkedin.com/in/yashasvitomar"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="social-link"
+                        aria-label="LinkedIn"
                     >
 
                         <i class="fa-brands fa-linkedin"></i>
@@ -2069,10 +1705,15 @@
                     </a>
 
 
+
+                    <!-- LEETCODE -->
+
                     <a
                         href="https://leetcode.com/u/yashasvitomar18/"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="social-link"
+                        aria-label="LeetCode"
                     >
 
                         <i class="fa-solid fa-code"></i>
@@ -2080,10 +1721,15 @@
                     </a>
 
 
+
+                    <!-- X / TWITTER -->
+
                     <a
                         href="https://x.com/just_yashasvi"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="social-link"
+                        aria-label="X"
                     >
 
                         <i class="fa-brands fa-x-twitter"></i>
@@ -2093,7 +1739,6 @@
 
                 </div>
 
-
             </div>
 
 
@@ -2102,10 +1747,43 @@
 
             <form
                 class="contact-form"
-                action="#"
+                action="https://formsubmit.co/yt.yashasvii@gmail.com"
                 method="POST"
             >
 
+
+                <!-- FORM SETTINGS -->
+
+                <input
+                    type="hidden"
+                    name="_subject"
+                    value="New Portfolio Contact Message"
+                >
+
+
+                <input
+                    type="hidden"
+                    name="_captcha"
+                    value="false"
+                >
+
+
+                <input
+                    type="hidden"
+                    name="_template"
+                    value="table"
+                >
+
+
+                <input
+                    type="hidden"
+                    name="_next"
+                    value="https://portfolio-navy-kappa-80.vercel.app/"
+                >
+
+
+
+                <!-- NAME -->
 
                 <div class="form-group">
 
@@ -2119,6 +1797,9 @@
                 </div>
 
 
+
+                <!-- EMAIL -->
+
                 <div class="form-group">
 
                     <input
@@ -2131,6 +1812,9 @@
                 </div>
 
 
+
+                <!-- MESSAGE -->
+
                 <div class="form-group">
 
                     <textarea
@@ -2142,6 +1826,9 @@
 
                 </div>
 
+
+
+                <!-- SEND -->
 
                 <button
                     type="submit"
@@ -2161,13 +1848,12 @@
 
         </div>
 
-
     </section>
 
 
 
     <!-- =====================================================
-                           FOOTER
+                         FOOTER
     ====================================================== -->
 
     <footer>
@@ -2178,9 +1864,9 @@
 
             <span style="color:#ff4d6d;">
                 Yashasvi Tomar
-            </span>.
+            </span>
 
-            All rights reserved.
+            . All rights reserved.
 
         </p>
 
