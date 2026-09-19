@@ -445,7 +445,7 @@
                                 <div class="hero-photo">
 
                                     <img
-                                        src="image2.png"
+                                        src="image4.png"
                                         alt="Yashasvi Tomar"
                                     >
 
@@ -523,7 +523,6 @@
 
             <div class="info-text">
 
-                <h5>BIOGRAPHY</h5>
 
                 <p>
 
@@ -564,30 +563,45 @@
                 <h3>About Me</h3>
 
 
+               <p>
+
+    I am a 3rd-year
+    <span>Electronics Engineering</span>
+    student at
+    <span>
+        Madhav Institute of Technology and Science (MITS)
+    </span>,
+    with a strong interest in building intelligent and
+    data-driven solutions.
+
+    I am passionate about
+    <span>Machine Learning, Deep Learning, Generative AI, RAG,
+    Data Science, Computer Vision,</span>
+    and
+    <span>Full-Stack Development</span>.
+
+    I enjoy turning ideas into practical projects and
+    continuously exploring new technologies to expand my
+    technical skills.
+
+    I consider myself a
+    <span>quick learner, problem solver, and collaborative team player</span>.
+    I enjoy working with people, sharing ideas, taking
+    responsibility, and contributing to projects as a team.
+
+    Along with technical development, I am also developing my
+    skills in
+    <span>communication, leadership, coordination, and teamwork</span>
+    through my involvement in college activities and
+    technical communities.
+
+    I believe in learning by building, experimenting with new
+    ideas, and improving with every project I work on.
+
+</p>
+
+
                 <p>
-
-                    I am a 3rd-year
-
-                    <span>Electronics Engineering</span>
-
-                    student at
-
-                    <span>
-                        Madhav Institute of Technology and Science (MITS)
-                    </span>.
-
-                    My interests include Machine Learning,
-                    Deep Learning, Generative AI, RAG,
-                    Data Science, Computer Vision,
-                    and Full-Stack Development.
-
-                </p>
-
-
-                <p>
-
-                    I enjoy building practical projects that combine
-                    intelligent systems with modern software engineering.
 
                     Currently, I am strengthening my DSA, AI/ML,
                     SQL, Data Analytics, and Next.js skills
@@ -1498,55 +1512,38 @@
         <div class="projects-container">
 
 
-            <!-- SIH -->
+           <a href="blogs/sih.html" class="blog-card-link">
 
-            <a
-                href="blogs/sih.html"
-                class="blog-card-link"
-            >
+    <div class="project-card blog-card">
 
-                <div class="project-card blog-card">
+        <div class="blog-mini-icon">
+            <i class="fa-solid fa-trophy"></i>
+        </div>
 
-                    <div class="blog-mini-icon">
+        <span class="blog-category">
+            SMART INDIA HACKATHON
+        </span>
 
-                        <i class="fa-solid fa-trophy"></i>
+        <h3>
+            SagarDrishti — SIH Experience
+        </h3>
 
-                    </div>
+        <p>
+            My journey of working on SagarDrishti,
+            a Smart India Hackathon solution focused on
+            maritime awareness using satellite imagery,
+            AIS vessel data, oceanographic data,
+            and weather information.
+        </p>
 
+        <div class="read-more">
+            Read Article
+            <i class="fa-solid fa-arrow-right"></i>
+        </div>
 
-                    <span class="blog-category">
-                        HACKATHON
-                    </span>
+    </div>
 
-
-                    <h3>
-                        SIH Experience
-                    </h3>
-
-
-                    <p>
-
-                        My experience, learnings, problem-solving
-                        approach, and technical journey while
-                        working around Smart India Hackathon
-                        problem statements.
-
-                    </p>
-
-
-                    <div class="read-more">
-
-                        Read Article
-
-                        <i class="fa-solid fa-arrow-right"></i>
-
-                    </div>
-
-                </div>
-
-            </a>
-
-
+</a>
 
             <!-- RESEARCH -->
 
@@ -1743,109 +1740,89 @@
 
 
 
-            <!-- CONTACT FORM -->
+           <form
+    class="contact-form"
+    action="https://formsubmit.co/yt.yashasvii@gmail.com"
+    method="POST"
+>
 
-            <form
-                class="contact-form"
-                action="https://formsubmit.co/yt.yashasvii@gmail.com"
-                method="POST"
-            >
+    <!-- Email Subject -->
+    <input
+        type="hidden"
+        name="_subject"
+        value="New Message from Yashasvi's Portfolio"
+    >
 
+    <!-- Disable Captcha -->
+    <input
+        type="hidden"
+        name="_captcha"
+        value="false"
+    >
 
-                <!-- FORM SETTINGS -->
+    <!-- Email Format -->
+    <input
+        type="hidden"
+        name="_template"
+        value="table"
+    >
 
-                <input
-                    type="hidden"
-                    name="_subject"
-                    value="New Portfolio Contact Message"
-                >
+    <!-- After Submission -->
+    <input
+        type="hidden"
+        name="_next"
+        value="https://portfolio-navy-kappa-80.vercel.app/"
+    >
 
+    <div class="form-group">
 
-                <input
-                    type="hidden"
-                    name="_captcha"
-                    value="false"
-                >
+        <input
+            type="text"
+            name="name"
+            placeholder="Your Name"
+            required
+        >
 
-
-                <input
-                    type="hidden"
-                    name="_template"
-                    value="table"
-                >
-
-
-                <input
-                    type="hidden"
-                    name="_next"
-                    value="https://portfolio-navy-kappa-80.vercel.app/"
-                >
-
-
-
-                <!-- NAME -->
-
-                <div class="form-group">
-
-                    <input
-                        type="text"
-                        name="name"
-                        placeholder="Your Name"
-                        required
-                    >
-
-                </div>
+    </div>
 
 
+    <div class="form-group">
 
-                <!-- EMAIL -->
+        <input
+            type="email"
+            name="email"
+            placeholder="Your Email"
+            required
+        >
 
-                <div class="form-group">
-
-                    <input
-                        type="email"
-                        name="email"
-                        placeholder="Your Email"
-                        required
-                    >
-
-                </div>
+    </div>
 
 
+    <div class="form-group">
 
-                <!-- MESSAGE -->
+        <textarea
+            name="message"
+            rows="5"
+            placeholder="Your Message"
+            required
+        ></textarea>
 
-                <div class="form-group">
-
-                    <textarea
-                        name="message"
-                        rows="5"
-                        placeholder="Your Message"
-                        required
-                    ></textarea>
-
-                </div>
+    </div>
 
 
+    <button
+        type="submit"
+        class="btn-home1 glow-genz-button"
+        style="width:100%;"
+    >
 
-                <!-- SEND -->
+        <i class="fa-solid fa-paper-plane"></i>
 
-                <button
-                    type="submit"
-                    class="btn-home1 glow-genz-button"
-                    style="width:100%;"
-                >
+        Send Message
 
-                    <i class="fa-solid fa-paper-plane"></i>
+    </button>
 
-                    Send Message
-
-                </button>
-
-
-            </form>
-
-
+</form>
         </div>
 
     </section>
