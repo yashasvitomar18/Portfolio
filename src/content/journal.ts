@@ -1,0 +1,2 @@
+import fs from "fs";
+export const posts=()=>fs.readdirSync("content/journal").filter(f=>f.endsWith(".md")).map(f=>{const [,head,body]=fs.readFileSync(`content/journal/${f}`,"utf8").split("---");const m=Object.fromEntries(head.trim().split("\n").map(l=>l.split(": ")));return{slug:f.slice(0,-3),title:m.title,date:m.date,category:m.category,body,minutes:Math.max(1,Math.round(body.split(/\s+/).length/200))}});
