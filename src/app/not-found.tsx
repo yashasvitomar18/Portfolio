@@ -1,0 +1,1 @@
+export default function NotFound(){return <div className="grid min-h-svh place-content-center gap-4 text-center"><h1 className="metal text-8xl">404</h1><p>This page doesn’t exist.</p><a href="/" className="underline">Return home</a></div>}
