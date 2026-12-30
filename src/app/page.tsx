@@ -14,9 +14,10 @@ const List=({items}:{items:string[]})=><ul className="mt-6 max-w-3xl">{items.map
 const btn="mag rounded-full border border-white/25 bg-white/5 px-6 py-3 backdrop-blur";
 
 export default async function Home(){
-  const gh=await repos(),resume=fs.existsSync("public/resume.pdf");
+  const gh=await repos(),resume=fs.existsSync("public/resume.pdf"),photo=["me.jpg","me.jpeg","me.png"].find(f=>fs.existsSync(`public/${f}`));
   return <>
     <section id="home" className="rise flex min-h-svh flex-col justify-center px-6 md:px-16">
+      {photo&&<img src={`/${photo}`} alt={site.name} width={160} height={160} className="glass mb-6 h-32 w-32 rounded-full! object-cover p-1.5 md:h-40 md:w-40"/>}
       <h1 className="metal text-6xl font-semibold tracking-tight md:text-8xl">{site.name}</h1>
       <p className="mt-6 text-xl text-titanium">{site.title}</p><p className="mt-2 text-muted">{site.tagline}</p>
       <div className="mt-10 flex flex-wrap gap-3"><a href="#projects" className="mag rounded-full bg-ink px-6 py-3 text-night">Explore my work</a>
@@ -31,6 +32,6 @@ export default async function Home(){
     <S id="research" title="Research"><div className="glass mt-8 max-w-4xl p-8 md:p-12"><h3 className="text-2xl md:text-4xl">{P.research.title}</h3><p className="mt-6 text-titanium">{P.research.meta}</p><p className="mt-3 text-muted">Abstract and methodology will be added from the manuscript.</p></div></S>
     <S id="experience" title="Experience"><List items={P.experience}/><h3 className="mt-12 text-2xl">Leadership</h3><List items={P.leadership}/><h3 className="mt-12 text-2xl">Achievements</h3><List items={P.achievements}/><h3 className="mt-12 text-2xl">Certifications</h3><List items={P.certifications}/></S>
     <S id="journal" title="Journal"><Journal items={posts().map(({body,...p})=>p)}/></S>
-    <S id="contact" title="Let’s build something intelligent."><p className="mt-6 max-w-2xl text-muted">I’m always open to meaningful conversations, research collaborations and opportunities to build impactful technology.</p><p className="mt-4 flex gap-5 underline"><a href={`mailto:${P.email}`}>{P.email}</a><a href={site.github}>GitHub</a></p><div className="glass mt-8 max-w-2xl px-6 pb-6"><Contact/></div></S>
+    <S id="contact" title="Let’s build something intelligent."><p className="mt-6 max-w-2xl text-muted">I’m always open to meaningful conversations, research collaborations and opportunities to build impactful technology.</p><p className="mt-4 flex gap-5 underline"><a href={`mailto:${P.email}`}>{P.email}</a><a href={site.github}>GitHub</a><a href="https://linkedin.com/in/yashasvitomar">LinkedIn</a><a href="https://leetcode.com/u/yashasvitomar18">LeetCode</a></p><div className="glass mt-8 max-w-2xl px-6 pb-6"><Contact/></div></S>
   </>;
 }
