@@ -19,11 +19,11 @@ function World({count,still,small}:{count:number;still:boolean;small:boolean}){
     a.rotation.x+=(t*.12+page*.5+m.current.y*.5-a.rotation.x)*e;
     a.rotation.y+=(t*.18+m.current.x*.8-a.rotation.y)*e;
     a.position.x+=((small?0:1.9-k*4.6+(page>2?7.4:0)*Math.min(page-2,1))-a.position.x)*e;
-    a.scale.setScalar((small?.6:1)*(1-k*.35));
+    const show=Math.min(Math.max((k-.15)/.6,0),1);a.visible=show>0;a.scale.setScalar((small?.6:.85)*show);
     d.rotation.y=t*.015+m.current.x*.08;d.position.y=(page*.12)%1+m.current.y*-.2;
   });
   return <>
-    <group ref={art} position={[small?0:1.9,small?.8:0,0]} scale={small?.6:1}>
+    <group ref={art} visible={false} position={[small?0:1.9,small?.8:0,0]} scale={small?.6:1}>
       <mesh><torusKnotGeometry args={[1.15,.36,small?128:256,32,2,3]}/><meshPhysicalMaterial color="#c9cbd1" metalness={1} roughness={.22} clearcoat={1} envMapIntensity={1.1}/></mesh>
       <mesh rotation={[1.2,.3,0]}><torusGeometry args={[2.15,.018,8,128]}/><meshStandardMaterial color="#e8e9ee" metalness={1} roughness={.15}/></mesh>
     </group>

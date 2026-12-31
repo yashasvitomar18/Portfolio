@@ -67,3 +67,15 @@ h2 em{font-style:normal;font-weight:inherit;letter-spacing:inherit}
   margin-top: 0;
 }
 .name .last { margin-left: 0.3em; }
+/* Large portrait in the hero */
+#home { position: relative; }
+#home img {
+  width: min(80vw, 22rem); height: auto; aspect-ratio: 1;
+  padding: 0; border: 0; border-radius: 0 !important;
+  background: none; box-shadow: none; backdrop-filter: none;
+  -webkit-mask-image: radial-gradient(closest-side, #000 68%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 68%, transparent 100%);
+}
+@media (min-width: 900px) {
+  #home img { position: absolute; right: 4%; top: 50%; translate: 0 -50%; width: min(42vw, 38rem); margin: 0; }
+}

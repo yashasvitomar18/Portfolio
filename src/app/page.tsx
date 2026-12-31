@@ -12,28 +12,12 @@ const List=({items}:{items:string[]})=><ul className="mt-6 max-w-3xl">{items.map
 const btn="mag rounded-full border border-white/25 bg-white/5 px-6 py-3 backdrop-blur";
 
 export default async function Home(){
-
-  const gh = await repos(), resume = true, photo = ["me.jpg", "me.jpeg", "me.png"].find(f => fs.existsSync(`public/${f}`));
-
+  const resume=fs.existsSync("public/resume.pdf"),photo=["me.jpg","me.jpeg","me.png"].find(f=>fs.existsSync(`public/${f}`));
   return <>
     <section id="home" className="rise flex min-h-svh flex-col justify-center px-6 md:px-16">
-      {photo && (
-        <img
-          src={`/${photo}`}
-          alt={site.name}
-          width={160}
-          height={160}
-          className="glass mb-6 h-32 w-32 rounded-full! object-cover p-1.5 md:h-40 md:w-40"
-        />
-      )}
-
-      <h1 className="name metal" aria-label={site.name}>
-        <span aria-hidden className="first">{site.name.split(" ")[0]}</span>
-        <span aria-hidden className="last">{site.name.split(" ")[1]}</span>
-      </h1>
-
-      <p className="label mt-8 text-titanium">{site.title}</p>
-      <p className="mt-3 font-accent text-3xl italic text-ink">{site.tagline}</p>
+      {photo&&<img src={`/${photo}`} alt={site.name} width={160} height={160} className="glass mb-6 h-32 w-32 rounded-full! object-cover p-1.5 md:h-40 md:w-40"/>}
+      <h1 className="name metal" aria-label={site.name}><span aria-hidden className="first">{site.name.split(" ")[0]}</span><span aria-hidden className="last">{site.name.split(" ")[1]}</span></h1>
+      <p className="label mt-8 text-titanium">{site.title}</p><p className="mt-3 font-accent text-3xl italic text-ink">{site.tagline}</p>
       <div className="mt-10 flex flex-wrap gap-3"><a href="#projects" className="mag rounded-full bg-ink px-6 py-3 text-night">Explore my work</a>
         {resume?<><a href="/resume.pdf" className={btn}>View resume</a><a href="/resume.pdf" download className={btn}>Download resume</a></>:<button disabled className={btn+" text-muted"}>Resume coming soon</button>}</div>
       <p className="mt-8 text-sm text-muted">{site.availability}. Scroll to explore.</p>
