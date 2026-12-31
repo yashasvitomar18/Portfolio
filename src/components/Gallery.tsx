@@ -8,6 +8,9 @@ type P=(typeof projects)[number];
 const shots:Record<string,number>={"researchmate-ai":2,neurosense:3};
 const src=(s:string,n:number)=>`/projects/${s==="researchmate-ai"?"researchmate":s}-${n}.png`;
 
+// Add a slug here after saving public/projects/<slug>-diagram.png
+const diagrams=new Set<string>([]);
+
 function Art({slug}:{slug:string}){
   const line={stroke:"#d7d9df",strokeWidth:2,fill:"none"} as const,soft={fill:"#ffffff14",stroke:"#ffffff55"} as const;
   const art:Record<string,React.ReactNode>={
@@ -19,8 +22,9 @@ function Art({slug}:{slug:string}){
   return <svg viewBox="0 0 400 200" className="h-full w-full" aria-hidden>{art[slug]}</svg>;
 }
 function Visual({p,n=1}:{p:P;n?:number}){
+  const [noAi,setNoAi]=useState(false);
   return <figure className="art relative aspect-video overflow-hidden rounded-xl">
-    {shots[p.slug]?<img src={src(p.slug,n)} alt={`${p.name} screenshot ${n}`} loading="lazy" className="h-full w-full object-cover object-top"/>:<><Art slug={p.slug}/><figcaption className="absolute bottom-2 right-3 text-xs text-muted">Illustration</figcaption></>}
+    {shots[p.slug]?<img src={src(p.slug,n)} alt={`${p.name} screenshot ${n}`} loading="lazy" className="h-full w-full object-cover object-top"/>:!noAi?<><img src={`/projects/${p.slug}-ai.png`} alt={`AI-generated illustration for ${p.name}`} ref={el=>{if(el&&el.complete&&!el.naturalWidth)setNoAi(true)}} onError={()=>setNoAi(true)} className="h-full w-full object-cover"/><figcaption className="absolute bottom-2 right-3 rounded bg-black/60 px-2 text-xs">AI-generated illustration</figcaption></>:diagrams.has(p.slug)?<img src={`/projects/${p.slug}-diagram.png`} alt={`${p.name} architecture diagram`} loading="lazy" className="h-full w-full bg-white object-contain"/>:<><Art slug={p.slug}/><figcaption className="absolute bottom-2 right-3 text-xs text-muted">Illustration</figcaption></>}
   </figure>;
 }
 export default function Gallery(){
@@ -44,7 +48,7 @@ export default function Gallery(){
         {[["Overview",p.summary],["Problem",p.problem],["Solution",p.model]].map(([h,t])=><section key={h}><h3 className="text-xl">{h}</h3><p className="mt-2 text-muted">{t}</p></section>)}
         <section><h3 className="text-xl">Key features</h3><ul className="mt-2 list-disc pl-5 text-muted">{p.features.map(f=><li key={f}>{f}</li>)}</ul></section>
         <section><h3 className="text-xl">Technology</h3><p className="mt-2 text-muted">{p.stack.join(", ")}</p></section>
-        <section><h3 className="text-xl">Architecture</h3><ol className="mt-3 flex flex-col gap-2 md:flex-row">{p.flow.map(f=><li key={f} className="flex-1 rounded-lg border border-white/20 bg-white/5 p-3 text-sm">{f}</li>)}</ol></section>
+        <section><h3 className="text-xl">Architecture</h3><ol className="mt-3 flex flex-col gap-2 md:flex-row">{p.flow.map(f=><li key={f} className="flex-1 rounded-lg border border-white/20 bg-white/5 p-3 text-sm">{f}</li>)}</ol>{diagrams.has(p.slug)&&<a href={`/projects/${p.slug}-diagram.png`} target="_blank" rel="noopener noreferrer"><img src={`/projects/${p.slug}-diagram.png`} alt={`${p.name} architecture diagram`} className="mt-4 w-full rounded-lg bg-white"/></a>}</section>
         {shots[p.slug]>1&&<section><h3 className="text-xl">Screenshots</h3><div className="mt-3 grid gap-3">{Array.from({length:shots[p.slug]-1},(_,i)=><Visual key={i} p={p} n={i+2}/>)}</div></section>}
         <p className="flex gap-5 underline"><a href={p.url}>GitHub repository</a><a href={`/projects/${p.slug}`}>Open as page</a></p>
       </motion.article>}
