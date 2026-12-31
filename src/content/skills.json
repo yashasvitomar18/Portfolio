@@ -1,420 +1,490 @@
 [
- {
-  "category": "Programming",
-  "items": [
-   {
-    "name": "Python",
-    "note": "General-purpose language for ML and APIs",
-    "used": [
-     "ResearchMate AI",
-     "AI Video Assistant",
-     "Churn Prediction",
-     "Kidney Classification",
-     "NeuroSense",
-     "Mindora AI"
+  {
+    "category": "Programming",
+    "items": [
+      {
+        "name": "Python",
+        "note": "General-purpose language for ML and APIs",
+        "used": [
+          "ResearchMate AI",
+          "AI Video Assistant",
+          "Churn Prediction",
+          "Kidney Classification",
+          "NeuroSense",
+          "Mindora AI"
+        ]
+      },
+      {
+        "name": "C++",
+        "note": "Systems language, common in problem solving",
+        "used": []
+      },
+      {
+        "name": "SQL",
+        "note": "Querying relational data",
+        "used": [
+          "ResearchMate AI",
+          "AI Video Assistant",
+          "Churn Prediction"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "note": "Scripting for interactive web pages",
+        "used": [
+          "NeuroSense",
+          "Mindora AI"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "note": "Typed JavaScript",
+        "used": [
+          "ResearchMate AI"
+        ]
+      }
     ]
-   },
-   {
-    "name": "C++",
-    "note": "Systems language, common in problem solving",
-    "used": []
-   },
-   {
-    "name": "SQL",
-    "note": "Querying relational data",
-    "used": [
-     "ResearchMate AI",
-     "AI Video Assistant",
-     "Churn Prediction"
+  },
+  {
+    "category": "Web development",
+    "items": [
+      {
+        "name": "HTML",
+        "note": "Structure of web pages",
+        "used": [
+          "NeuroSense",
+          "Mindora AI"
+        ]
+      },
+      {
+        "name": "CSS",
+        "note": "Styling and responsive layouts",
+        "used": [
+          "NeuroSense",
+          "Mindora AI"
+        ]
+      },
+      {
+        "name": "Next.js",
+        "note": "React framework",
+        "used": [
+          "ResearchMate AI"
+        ]
+      },
+      {
+        "name": "Tailwind CSS",
+        "note": "Utility-first styling",
+        "used": [
+          "ResearchMate AI"
+        ]
+      },
+      {
+        "name": "Framer Motion",
+        "note": "React animation",
+        "used": [
+          "ResearchMate AI"
+        ]
+      },
+      {
+        "name": "FastAPI",
+        "note": "Python API framework",
+        "used": [
+          "ResearchMate AI",
+          "Churn Prediction",
+          "NeuroSense",
+          "Mindora AI"
+        ]
+      },
+      {
+        "name": "REST APIs",
+        "note": "HTTP interfaces between systems",
+        "used": [
+          "ResearchMate AI",
+          "Churn Prediction",
+          "NeuroSense",
+          "Mindora AI"
+        ]
+      },
+      {
+        "name": "Streamlit",
+        "note": "Python data apps",
+        "used": [
+          "AI Video Assistant"
+        ]
+      },
+      {
+        "name": "SQLAlchemy",
+        "note": "Python database toolkit",
+        "used": [
+          "ResearchMate AI",
+          "Churn Prediction"
+        ]
+      },
+      {
+        "name": "PostgreSQL",
+        "note": "Relational database",
+        "used": [
+          "ResearchMate AI"
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "category": "Data",
-  "items": [
-   {
-    "name": "Pandas",
-    "note": "Tabular data handling",
-    "used": [
-     "Churn Prediction",
-     "Kidney Classification",
-     "Mindora AI"
+  },
+  {
+    "category": "Core CS",
+    "items": [
+      {
+        "name": "Data structures and algorithms",
+        "note": "Efficient problem solving",
+        "used": []
+      },
+      {
+        "name": "DBMS",
+        "note": "Designing and querying databases",
+        "used": []
+      },
+      {
+        "name": "Operating systems",
+        "note": "Processes, memory and scheduling",
+        "used": []
+      },
+      {
+        "name": "Object-oriented programming",
+        "note": "Modelling code with classes and objects",
+        "used": []
+      },
+      {
+        "name": "Problem solving",
+        "note": "Breaking problems into clear steps",
+        "used": []
+      }
     ]
-   },
-   {
-    "name": "NumPy",
-    "note": "Numerical arrays",
-    "used": [
-     "ResearchMate AI",
-     "AI Video Assistant",
-     "Churn Prediction",
-     "Kidney Classification",
-     "NeuroSense",
-     "Mindora AI"
+  },
+  {
+    "category": "Data",
+    "items": [
+      {
+        "name": "Pandas",
+        "note": "Tabular data handling",
+        "used": [
+          "Churn Prediction",
+          "Kidney Classification",
+          "Mindora AI"
+        ]
+      },
+      {
+        "name": "NumPy",
+        "note": "Numerical arrays",
+        "used": [
+          "ResearchMate AI",
+          "AI Video Assistant",
+          "Churn Prediction",
+          "Kidney Classification",
+          "NeuroSense",
+          "Mindora AI"
+        ]
+      },
+      {
+        "name": "Exploratory data analysis",
+        "note": "Understanding data before modelling",
+        "used": [
+          "Churn Prediction"
+        ]
+      },
+      {
+        "name": "Data cleaning",
+        "note": "Fixing missing and inconsistent values",
+        "used": []
+      },
+      {
+        "name": "Data preprocessing",
+        "note": "Preparing inputs for models",
+        "used": [
+          "Churn Prediction",
+          "NeuroSense"
+        ]
+      },
+      {
+        "name": "Data visualization",
+        "note": "Charts that explain data",
+        "used": [
+          "Churn Prediction",
+          "Kidney Classification"
+        ]
+      },
+      {
+        "name": "Feature engineering",
+        "note": "Building informative inputs",
+        "used": [
+          "Churn Prediction"
+        ]
+      },
+      {
+        "name": "Statistical analysis",
+        "note": "Summaries, distributions and relationships",
+        "used": []
+      },
+      {
+        "name": "OriginLab",
+        "note": "Scientific analysis and graphing",
+        "used": []
+      },
+      {
+        "name": "Power BI",
+        "note": "Interactive business reports",
+        "used": []
+      },
+      {
+        "name": "Excel",
+        "note": "Spreadsheet analysis",
+        "used": []
+      }
     ]
-   },
-   {
-    "name": "Exploratory data analysis",
-    "note": "Understanding data before modelling",
-    "used": [
-     "Churn Prediction"
+  },
+  {
+    "category": "Machine learning",
+    "items": [
+      {
+        "name": "Scikit-learn",
+        "note": "Classical ML toolkit",
+        "used": [
+          "Churn Prediction",
+          "Mindora AI"
+        ]
+      },
+      {
+        "name": "Supervised learning",
+        "note": "Learning from labelled data",
+        "used": []
+      },
+      {
+        "name": "Classification",
+        "note": "Predicting categories",
+        "used": [
+          "Churn Prediction",
+          "Kidney Classification"
+        ]
+      },
+      {
+        "name": "Regression",
+        "note": "Predicting numbers",
+        "used": []
+      },
+      {
+        "name": "Feature selection",
+        "note": "Keeping useful inputs",
+        "used": []
+      },
+      {
+        "name": "Model evaluation",
+        "note": "Measuring how well a model does",
+        "used": [
+          "Churn Prediction"
+        ]
+      },
+      {
+        "name": "XGBoost",
+        "note": "Gradient-boosted trees",
+        "used": [
+          "Churn Prediction"
+        ]
+      },
+      {
+        "name": "ML pipelines",
+        "note": "Repeatable training steps",
+        "used": [
+          "AI Video Assistant",
+          "Churn Prediction"
+        ]
+      }
     ]
-   },
-   {
-    "name": "Data cleaning",
-    "note": "Fixing missing and inconsistent values",
-    "used": []
-   },
-   {
-    "name": "Data preprocessing",
-    "note": "Preparing inputs for models",
-    "used": [
-     "Churn Prediction",
-     "NeuroSense"
+  },
+  {
+    "category": "Deep learning",
+    "items": [
+      {
+        "name": "TensorFlow",
+        "note": "Neural network framework",
+        "used": [
+          "NeuroSense"
+        ]
+      },
+      {
+        "name": "CNN",
+        "note": "Networks for image data",
+        "used": []
+      },
+      {
+        "name": "BiGRU",
+        "note": "Reads sequences in both directions",
+        "used": [
+          "NeuroSense"
+        ]
+      },
+      {
+        "name": "Neural networks",
+        "note": "Layered learned models",
+        "used": [
+          "NeuroSense"
+        ]
+      },
+      {
+        "name": "Model training",
+        "note": "Fitting model weights",
+        "used": []
+      },
+      {
+        "name": "Model inference",
+        "note": "Running a trained model",
+        "used": [
+          "Churn Prediction",
+          "NeuroSense"
+        ]
+      },
+      {
+        "name": "Keras",
+        "note": "High-level neural network API",
+        "used": []
+      }
     ]
-   },
-   {
-    "name": "Data visualization",
-    "note": "Charts that explain data",
-    "used": [
-     "Churn Prediction",
-     "Kidney Classification"
+  },
+  {
+    "category": "NLP and GenAI",
+    "items": [
+      {
+        "name": "Natural language processing",
+        "note": "Working with text",
+        "used": [
+          "NeuroSense"
+        ]
+      },
+      {
+        "name": "Text classification",
+        "note": "Labelling text",
+        "used": [
+          "NeuroSense"
+        ]
+      },
+      {
+        "name": "RAG",
+        "note": "Answers grounded in retrieved text",
+        "used": [
+          "AI Video Assistant"
+        ]
+      },
+      {
+        "name": "LLM integration",
+        "note": "Connecting language models to apps",
+        "used": [
+          "ResearchMate AI",
+          "AI Video Assistant"
+        ]
+      },
+      {
+        "name": "Embeddings",
+        "note": "Text as vectors",
+        "used": [
+          "ResearchMate AI",
+          "AI Video Assistant"
+        ]
+      },
+      {
+        "name": "Vector search",
+        "note": "Finding similar passages",
+        "used": [
+          "ResearchMate AI",
+          "AI Video Assistant"
+        ]
+      },
+      {
+        "name": "FAISS",
+        "note": "Vector similarity library",
+        "used": [
+          "ResearchMate AI"
+        ]
+      },
+      {
+        "name": "LangChain",
+        "note": "LLM application framework",
+        "used": [
+          "ResearchMate AI",
+          "AI Video Assistant"
+        ]
+      },
+      {
+        "name": "Prompt engineering",
+        "note": "Writing effective model instructions",
+        "used": []
+      },
+      {
+        "name": "ChromaDB",
+        "note": "Vector database",
+        "used": [
+          "AI Video Assistant"
+        ]
+      },
+      {
+        "name": "Whisper",
+        "note": "Speech-to-text model",
+        "used": [
+          "AI Video Assistant"
+        ]
+      },
+      {
+        "name": "Mistral AI",
+        "note": "Hosted language models",
+        "used": [
+          "AI Video Assistant"
+        ]
+      }
     ]
-   },
-   {
-    "name": "Feature engineering",
-    "note": "Building informative inputs",
-    "used": [
-     "Churn Prediction"
+  },
+  {
+    "category": "MLOps and tools",
+    "items": [
+      {
+        "name": "MLflow",
+        "note": "Experiment tracking",
+        "used": [
+          "Churn Prediction",
+          "Kidney Classification"
+        ]
+      },
+      {
+        "name": "DVC",
+        "note": "Data and pipeline versioning",
+        "used": [
+          "Kidney Classification"
+        ]
+      },
+      {
+        "name": "Docker",
+        "note": "Containerised deployment",
+        "used": [
+          "ResearchMate AI",
+          "AI Video Assistant",
+          "Churn Prediction",
+          "NeuroSense"
+        ]
+      },
+      {
+        "name": "Git",
+        "note": "Version control",
+        "used": []
+      },
+      {
+        "name": "GitHub",
+        "note": "Code hosting and collaboration",
+        "used": []
+      },
+      {
+        "name": "Jupyter Notebook",
+        "note": "Interactive analysis",
+        "used": [
+          "Churn Prediction",
+          "Kidney Classification",
+          "Mindora AI"
+        ]
+      }
     ]
-   },
-   {
-    "name": "Statistical analysis",
-    "note": "Summaries, distributions and relationships",
-    "used": []
-   },
-   {
-    "name": "OriginLab",
-    "note": "Scientific analysis and graphing",
-    "used": []
-   },
-   {
-    "name": "Power BI",
-    "note": "Interactive business reports",
-    "used": []
-   },
-   {
-    "name": "Excel",
-    "note": "Spreadsheet analysis",
-    "used": []
-   }
-  ]
- },
- {
-  "category": "Machine learning",
-  "items": [
-   {
-    "name": "Scikit-learn",
-    "note": "Classical ML toolkit",
-    "used": [
-     "Churn Prediction",
-     "Mindora AI"
-    ]
-   },
-   {
-    "name": "Supervised learning",
-    "note": "Learning from labelled data",
-    "used": []
-   },
-   {
-    "name": "Classification",
-    "note": "Predicting categories",
-    "used": [
-     "Churn Prediction",
-     "Kidney Classification"
-    ]
-   },
-   {
-    "name": "Regression",
-    "note": "Predicting numbers",
-    "used": []
-   },
-   {
-    "name": "Feature selection",
-    "note": "Keeping useful inputs",
-    "used": []
-   },
-   {
-    "name": "Model evaluation",
-    "note": "Measuring how well a model does",
-    "used": [
-     "Churn Prediction"
-    ]
-   },
-   {
-    "name": "XGBoost",
-    "note": "Gradient-boosted trees",
-    "used": [
-     "Churn Prediction"
-    ]
-   },
-   {
-    "name": "ML pipelines",
-    "note": "Repeatable training steps",
-    "used": [
-     "AI Video Assistant",
-     "Churn Prediction"
-    ]
-   }
-  ]
- },
- {
-  "category": "Deep learning",
-  "items": [
-   {
-    "name": "TensorFlow",
-    "note": "Neural network framework",
-    "used": [
-     "NeuroSense"
-    ]
-   },
-   {
-    "name": "CNN",
-    "note": "Networks for image data",
-    "used": []
-   },
-   {
-    "name": "BiGRU",
-    "note": "Reads sequences in both directions",
-    "used": [
-     "NeuroSense"
-    ]
-   },
-   {
-    "name": "Neural networks",
-    "note": "Layered learned models",
-    "used": [
-     "NeuroSense"
-    ]
-   },
-   {
-    "name": "Model training",
-    "note": "Fitting model weights",
-    "used": []
-   },
-   {
-    "name": "Model inference",
-    "note": "Running a trained model",
-    "used": [
-     "Churn Prediction",
-     "NeuroSense"
-    ]
-   }
-  ]
- },
- {
-  "category": "NLP and GenAI",
-  "items": [
-   {
-    "name": "Natural language processing",
-    "note": "Working with text",
-    "used": [
-     "NeuroSense"
-    ]
-   },
-   {
-    "name": "Text classification",
-    "note": "Labelling text",
-    "used": [
-     "NeuroSense"
-    ]
-   },
-   {
-    "name": "RAG",
-    "note": "Answers grounded in retrieved text",
-    "used": [
-     "AI Video Assistant"
-    ]
-   },
-   {
-    "name": "LLM integration",
-    "note": "Connecting language models to apps",
-    "used": [
-     "ResearchMate AI",
-     "AI Video Assistant"
-    ]
-   },
-   {
-    "name": "Embeddings",
-    "note": "Text as vectors",
-    "used": [
-     "ResearchMate AI",
-     "AI Video Assistant"
-    ]
-   },
-   {
-    "name": "Vector search",
-    "note": "Finding similar passages",
-    "used": [
-     "ResearchMate AI",
-     "AI Video Assistant"
-    ]
-   },
-   {
-    "name": "FAISS",
-    "note": "Vector similarity library",
-    "used": [
-     "ResearchMate AI"
-    ]
-   },
-   {
-    "name": "LangChain",
-    "note": "LLM application framework",
-    "used": [
-     "ResearchMate AI",
-     "AI Video Assistant"
-    ]
-   }
-  ]
- },
- {
-  "category": "Backend",
-  "items": [
-   {
-    "name": "Python backend development",
-    "note": "Server-side Python services",
-    "used": [
-     "ResearchMate AI",
-     "Churn Prediction",
-     "NeuroSense",
-     "Mindora AI"
-    ]
-   },
-   {
-    "name": "FastAPI",
-    "note": "Python API framework",
-    "used": [
-     "ResearchMate AI",
-     "Churn Prediction",
-     "NeuroSense",
-     "Mindora AI"
-    ]
-   },
-   {
-    "name": "REST APIs",
-    "note": "HTTP interfaces between systems",
-    "used": [
-     "ResearchMate AI",
-     "Churn Prediction",
-     "NeuroSense",
-     "Mindora AI"
-    ]
-   },
-   {
-    "name": "Next.js",
-    "note": "React framework",
-    "used": [
-     "ResearchMate AI"
-    ]
-   },
-   {
-    "name": "TypeScript",
-    "note": "Typed JavaScript",
-    "used": [
-     "ResearchMate AI"
-    ]
-   },
-   {
-    "name": "Streamlit",
-    "note": "Python data apps",
-    "used": [
-     "AI Video Assistant"
-    ]
-   },
-   {
-    "name": "SQLAlchemy",
-    "note": "Python database toolkit",
-    "used": [
-     "ResearchMate AI",
-     "Churn Prediction"
-    ]
-   }
-  ]
- },
- {
-  "category": "MLOps and tools",
-  "items": [
-   {
-    "name": "MLflow",
-    "note": "Experiment tracking",
-    "used": [
-     "Churn Prediction",
-     "Kidney Classification"
-    ]
-   },
-   {
-    "name": "DVC",
-    "note": "Data and pipeline versioning",
-    "used": [
-     "Kidney Classification"
-    ]
-   },
-   {
-    "name": "Docker",
-    "note": "Containerised deployment",
-    "used": [
-     "ResearchMate AI",
-     "AI Video Assistant",
-     "Churn Prediction",
-     "NeuroSense"
-    ]
-   },
-   {
-    "name": "Git",
-    "note": "Version control",
-    "used": []
-   },
-   {
-    "name": "GitHub",
-    "note": "Code hosting and collaboration",
-    "used": []
-   },
-   {
-    "name": "Jupyter Notebook",
-    "note": "Interactive analysis",
-    "used": [
-     "Churn Prediction",
-     "Kidney Classification",
-     "Mindora AI"
-    ]
-   },
-   {
-    "name": "PostgreSQL",
-    "note": "Relational database",
-    "used": [
-     "ResearchMate AI"
-    ]
-   }
-  ]
- },
- {
-  "category": "Interface",
-  "items": [
-   {
-    "name": "Tailwind CSS",
-    "note": "Utility-first styling",
-    "used": [
-     "ResearchMate AI"
-    ]
-   },
-   {
-    "name": "Framer Motion",
-    "note": "React animation",
-    "used": [
-     "ResearchMate AI"
-    ]
-   }
-  ]
- }
+  }
 ]
